@@ -1,0 +1,294 @@
+SOURCE: La fabrique de l'idiot (notes)
+DATE: 2026-07-03
+---
+all actually applies [musique] to a humanoid robot. And what can it do? It can do anything you want. So it can be a teacher, babysit your kids. It can walk yourgies.
+
+Nous sommes en 2029. Les États-Unis confient leur système de défense antimissile à l'IA militaire [musique] développé par Open AI, GPT défense. Chez
+0:3535 secondesOpen AI, personne n'a compris que GPT défense était trop intelligent. L devient consciente et décide que l'humanité est une menace pour sa
+0:4343 secondessurvie. Pour se protéger, elle déclenche une attaque nucléaire sur la Russie, ce qui provoque la troisème guerre mondiale.
+0:5151 secondesMais pour la super intelligence, l'apocalypse nucléaire n'est pas suffisante. Elle pirate les usines de Tesla et se fabrique une armée de robots
+0:5959 secondestueurs pour traquer les survivants et les réduire un esclavage.
+1:041 minute et 4 secondesSi cette histoire ressemble à de la science-fiction, c'est parce que c'est de la science-fiction.
+1:141 minute et 14 secondes[musique]
+1:291 minute et 29 secondesC'était les années 80. La bonne nouvelle, c'est que le voyage dans le temps, ça n'existe pas. La mauvaise nouvelle, c'est que des chercheurs très sérieux, y compris les anciens employés
+1:371 minute et 37 secondesde Google et d'Open AI, voi dans l'IA un risque existentiel pour l'humanité.
+1:461 minute et 46 secondesEt ça fait froid dans le dos. Mais il y a deux problèmes avec cette vision de l'apocalypse. Déjà cette extermination de l'humanité, elle repose sur des
+1:541 minute et 54 secondestechnologies qui n'existent pas. En tout cas pas encore. Mais surtout le vrai problème de ce scénario à la Terminator,
+2:002 minutesc'est qu'il cache un autre scénario plus insidieux mais tout aussi dangereux.
+2:072 minutes et 7 secondesPour le comprendre, je vais vous poser une question. [musique] Si vous êtes un utilisateur de chat GPT, quand est la dernière fois que vous avez pris une décision importante sans le consulter ?
+2:182 minutes et 18 secondesÉcrisz un mail en anglais de votre propre main. Cherchez une aiguille [musique] dans la botte de foin de Google tout seul si vous êtes comme moi.
+2:252 minutes et 25 secondesÇa fait longtemps. Ce chatbot qui à l'origine répondait à des questions triviales devient petit à petit notre assistant multitâche et notre confident.
+2:342 minutes et 34 secondesOn lui délègue de plus en plus et on [musique] regarde des vidéos pendant que lui travaille. Et c'est évident que voir ces tâches parfois ingrates maintenant
+2:422 minutes et 42 secondesréalisé en quelques [musique] minutes a quelque chose de jouissif. Mais vous êtes-vous déjà demandé quelles étaient les conséquences à long terme de cette
+2:512 minutes et 51 secondesmagie ? Avez-vous pensé au scénario où dans quelques années, [musique] après avoir progressivement perdu toutes
+2:572 minutes et 57 secondesses capacités, votre cerveau se soit [musique] atrophié ? En fait, la question qui devrait tous nous préoccuper, ce n'est pas que Lia perde
+3:063 minutes et 6 secondesle contrôle, mais qu'elle devienne tellement indispensable qu'on devienne incapable [musique] de rien. Le danger
+3:133 minutes et 13 secondesqui nous guide vraiment, c'est que l'humanité devienne complètement connant.
+3:213 minutes et 21 secondes[musique]
+3:283 minutes et 28 secondes[musique]
+3:463 minutes et 46 secondesSouvenez-vous quand Chad GPT a débarqué, on a assisté à un clivage assez violent entre les ravis de la tech et les sceptiques. Est-ce que Chat GBT nous
+3:553 minutes et 55 secondesrend idiot ? L'utilisation de l'intelligence artificielle générative aurait pour conséquence de nous ramollir le ciboulour ?
+4:014 minutes et 1 secondeEst-ce qu'on voit nos enfants qui dans 2 3 ans vont nous dire "Papa, maman, pourquoi je vais à l'école moi ? Si des systèmes sur un simple instruction de ma part va produire du texte. Pourquoi
+4:104 minutes et 10 secondesj'apprends la grammaire ? Pourquoi j'apprends l'orthographe ? Toutes ces questions, je les ai pas posées.
+4:144 minutes et 14 secondesPourquoi ? Parce que tout le monde a prêché que par utilitarisme pratique.
+4:174 minutes et 17 secondesOn ne pourra pas travailler sans Lia dans le futur. Le problème, c'est de faire mieux avec Lia que sans Lia. C'est ça le sujet, d'interdire l'IA qu'on
+4:264 minutes et 26 secondesdirait nos enfants directement au chômage de longue durée parce que sans IA, on ne pourra pas être compétitif.
+4:314 minutes et 31 secondesLes enthousiastes nous ont annoncé un tueur de chatbot aux possibilités infinies et la fin du travail c'était un peu prématuré mais dans le camp des
+4:404 minutes et 40 secondessceptiques, les réactions étaient peut-être encore plus excessives. Pour les sceptiques, Chat GPT n'était qu'un gadget qui mentait et hallucinait tout
+4:484 minutes et 48 secondesle temps. Un joli joujou mais clairement pas une révolution et encore moins une raison de s'inquiéter. Et c'est vrai que j'ai pété 3.5, le premier modèle auquel
+4:574 minutes et 57 secondesle grand public a eu accès. Il y avait beaucoup de problèmes. Son entraînement s'arrêtait à juin 2021, ce qu'il rendait incapable de répondre à des questions
+5:045 minutes et 4 secondesd'actualité. Il ne sourçait jamais ses réponses, donc impossible de vérifier leur véracité sans passer par une recherche Google. Et pire, il était un
+5:125 minutes et 12 secondespeu schizophrène. Tantôt, il changeait d'avis comme de chemise pour vous faire plaisir. Tantôt, il était incapable de reconnaître ses erreurs quand vous lui
+5:205 minutes et 20 secondesfaisiez la remarquer. Donc tout ça a donné un outil avec de grosses limitations. Mais ça n'a pas empêché deux catégories de personnes de se jeter
+5:285 minutes et 28 secondessur chat GPT. La première catégorie que je connais bien, ce sont les développeurs, que ce soi les étudiants ou les hobbyistes. La perspective d'un
+5:365 minutes et 36 secondeschatbot capable d'écrire non pas quelques lignes, mais un script complexe en intégralité, c'était comme un paquet
+5:445 minutes et 44 secondesde bonbons pour un enfant le soir d'Halloween. Ça donnait des expériences amusantes et du code foireux, mais c'était loin d'annoncer ce qui allait
+5:525 minutes et 52 secondesarriver plus tard. La deuxième catégorie, ce sont les lycéens et les étudiants de tous horizons. Eux, ils vont pas demander à GPT de leur écrire du code. [musique] Ils vont lui faire
+6:016 minutes et 1 secondefaire leur devoirs évidemment et même l'inviter aux examens. C'est le début d'une vague d'Autriche qui va retourner le bateau de l'éducation nationale.
+6:116 minutes et 11 secondesUne vague nous a submergé. Ils ont utilisé Lia. Nous, on l'avait même pas encore utilisé. Je savais même pas comment ça marchait. Si on prend le
+6:196 minutes et 19 secondespremier cas intéressant de Triche assisté par GPT en France, il remonte à janvier 2023, à peine 6 semaines après
+6:276 minutes et 27 secondessa mise en ligne et c'est Stéphane Bonvolet qui en a fait les frais.
+6:316 minutes et 31 secondesStéphane, il est spécialiste du handicap et dans le cadre d'un master, il donne à ses élèves un devoir maison. Sauf que quand il corrige les copies, il remarque
+6:396 minutes et 39 secondesque la moitié d'entre elles sont étrangement ressemblantes. Même structure, même nombre de mots et elles finissent toutes par une anecdote
+6:496 minutes et 49 secondespersonnelle. Apparemment, tous les élèves ont à un grand-parent handicapé.
+6:536 minutes et 53 secondesEt le plus bizarre, c'est que les copies contiennent beaucoup moins de fautes d'orthographe que d'habitude. En fait, Stéphane est le premier prof confronté à
+7:017 minutes et 1 secondece qui est maintenant omniprésent. Ce style étrange, à la fois génial et sans âme, ce texte que la moitié de la classe
+7:097 minutes et 9 secondesn'a pas vraiment écrit, ce qu'on pourrait appeler le vomi de chat [musique] GPT. Ça peut faire sourire mais depuis ce premier cas, la triche a
+7:187 minutes et 18 secondespris une tournure incontrôlable notamment parce que les étudiants ont appris des technique de Suu pour ne pas se faire repérer. Par exemple, demander
+7:257 minutes et 25 secondesà GPT de rajouter des fautes d'orthographe dans leur texte pour le rendre plus humain. Mais surtout parce que depuis GPT 3.5 et son incapacité à
+7:347 minutes et 34 secondesfaire de la philosophie, il y a eu un paquet d'itération chez Open AI et chez ses concurrents. En seulement quelques mois, les LLM sont devenus capables de
+7:427 minutes et 42 secondesprouesses qui hier encore relevait de la science-fiction. Donc oubliez l'assistant enfermé dans ses poids obsolètes. Maintenant, tous les modèles
+7:507 minutes et 50 secondesmajeurs ont accès au web pour faire des recherches en temps réel. Oubliez les modèles aveugles, incapables de lire un graphique. La norme, c'est le
+7:597 minutes et 59 secondesmultimodal. Géini peut traiter des images de l'audio, déchiffrer votre écriture manuscrite en patte de mouche et il peut même analyser tous les
+8:078 minutes et 7 secondesmouvements suspect dans des heures de vidéosurveillance. [musique] Mais surtout oubliez le LLM amnésique qui perd le fil de la conversation au bout
+8:168 minutes et 16 secondesdu 5e prompt. La grosse révolution c'est les modes de prch. Par exemple, Gemini 3 peut digérer 1500 pages de documents
+8:248 minutes et 24 secondespour vous faire un rapport digne de Mininz. Et la suite sur le gâteau, c'est que si vous lui demandez une synthèse audio des recherches, il vous crée un
+8:328 minutes et 32 secondespodcast de 20 minutes avec non pas un mais deux animateurs qui discutent des résultats.
+8:458 minutes et 45 secondesBref, ignorer la révolution en cours, c'est juste se mettre des œillères de la taille d'une feuille à 4. Et en vrai, les sceptiques, ils commencent à se
+8:548 minutes et 54 secondesfaire rare. D'après les estimations, en 2025, 80 % des lycéens français utilisent un LM, une adoption massive
+9:029 minutes et 2 secondesqui a notamment signer la mort des devoirs maison. La majorité des enseignants refusent désormais de les noter et certains ont carrément arrêté
+9:109 minutes et 10 secondesd'en donner. Et leur argument, c'est que ils savent plus s'ils sont en train d'évaluer le travail des élèves ou de chat GPT. Donc aucun intérêt. Alors
+9:189 minutes et 18 secondesaprès tout, est-ce que c'est si grave d'utiliser une sorte de super moteur de recherche pour faire ses devoirs ? Pour pouvoir trancher si l'invasion de Lia
+9:269 minutes et 26 secondesdans les écoles est une bonne ou une mauvaise nouvelle, il faut qu'on explore ce qui se passe dans notre cerveau quand on apprend. Et au passage, ça nous
+9:359 minutes et 35 secondespermettra peut-être de comprendre à quoi sert vraiment un prof.
+9:399 minutes et 39 secondesSi vous voulez apprendre le japonais, il va falloir étudier le vocabulaire, les règles de grammaire et au moins deux alphabets syllabiques. Si vous faites
+9:479 minutes et 47 secondesjaponais LV3 au lycée, toutes ces infos, c'est le prof qui va vous les donner.
+9:529 minutes et 52 secondesMais vous pouvez aussi acheter une méthode ou investir dans des cours en ligne. Il y a d'ailleurs une dernière option qui est de partir directement au
+9:599 minutes et 59 secondesJapon. Et pour préparer au mieux votre voyage, je vous conseille de regarder du côté du Bigy qui est le partenaire de cette vidéo. C'est une boîte française
+10:0710 minutes et 7 secondesqui propose des forfaits data iim dans plus de 200 destinations et vous fera économiser jusqu'à 90 % sur les frais
+10:1510 minutes et 15 secondesd'itinérance. Les SIM s'active automatiquement à l'arrivée euh que vous sortiez de l'avion ou dès que vous passez la frontière en train et ça fonctionne en parallèle de votre SIM
+10:2310 minutes et 23 secondespour garder WhatsApp ou signal. Truc sympa, c'est que ce sont les seuls qui vous permettent de recharger alors même que vous n'avez plus aucune donnée
+10:3010 minutes et 30 secondesrestante. Je vous mets le lien et un code en description pour avoir 10 % de réduction pour vos prochaines vacances.
+10:3610 minutes et 36 secondesMerci à Ubigi de soutenir notre travail et on reprend.
+10:4310 minutes et 43 secondes[musique]
+10:4510 minutes et 45 secondesEn fait, que vous ayez un prof au Japon ou ici, cette collecte d'information, c'est la première étape de l'apprentissage. La théorie, c'est la
+10:5310 minutes et 53 secondesphase où notre cerveau encode l'information. Et contrairement à ce qu'on pourrait croire, c'est assez simple à comprendre. Le cerveau, c'est
+11:0011 minutesun immense réseau électrique. Dans ce réseau, deux zones travaillent ensemble quand vous apprenez. Le cortex préfrontal, c'est un peu votre mémoire
+11:0811 minutes et 8 secondesvive. Il gère la concentration et le raisonnement. Et l'hippocamp, c'est lui qui encode les nouvelles informations.
+11:1511 minutes et 15 secondesSi votre cerveau est un disque dur, l'hippocamp, [musique] c'est la tête d'écriture. Quand vous apprenez quelque chose de nouveau, ces deux zones
+11:2211 minutes et 22 secondess'activent intensément. Des signaux électriques circulent, des connexions se créent. Votre cerveau est littéralement en train de se recabler. Et c'est là
+11:3111 minutes et 31 secondesqu'intervient la deuxième étape, la pratique. Remplir un texte à trou, traduire une liste de mots, restituer
+11:3811 minutes et 38 secondesdes caractères. Tout ça force le cerveau à aller rechercher l'information qu'il a stocké. Et c'est là qu'un nouvel acteur entre en jeu, les ganglions de la base.
+11:4811 minutes et 48 secondes[musique] Alors, leur rôle, c'est de transformer l'effort conscient en automatisme. Plus vous répétez, plus ils prennent le relais jusqu'à un moment où
+11:5611 minutes et 56 secondesça devient naturel. Après 3 ans de japonais, vous avez plus besoin de réfléchir pour tracer un caractère. Les ganglions de la base gèrent ça en pilote
+12:0512 minutes et 5 secondesautomatique. On pourrait se dire que ces deux étapes suffisent. des cours théoriques suivis d'une mise en pratique. Mais qu'est-ce qui se passe si on se trompe pendant les exercices ?
+12:1512 minutes et 15 secondesEst-ce qu'on serait pas en train d'encoder la mauvaise information ?
+12:1912 minutes et 19 secondesC'est pour ça qu'en réalité, pour apprendre efficacement, il nous faut une troisième étape, la métacognition.
+12:2712 minutes et 27 secondesLa métacognition, c'est la pensée qu'on est capable d'avoir sur notre propre pensée. Quand on ouvre le corriger d'un
+12:3312 minutes et 33 secondesexercice, nos neurones dopamineergique libèrent plus ou moins de dopamine selon que la réponse est correcte ou fausse.
+12:4112 minutes et 41 secondesC'est ce qu'on [musique] appelle le signal d'erreur de prédiction. Une sorte de carotte qui pousse le cerveau à s'adapter pour conserver les
+12:4912 minutes et 49 secondescomportements satisfaisants et supprimer [musique] les autres. Autrement dit, mettre à jour ses connaissances et sa méthodologie. Et c'est fondamental pour
+12:5712 minutes et 57 secondesque les ganglions de la base sachent quelle connexion renforcer et quelle connexion supprimée. Et c'est là qu'on voit que un prof à l'ancienne, il
+13:0413 minutes et 4 secondesintervient à chacune de ces trois étapes. D'abord, il enseigne la théorie pendant les cours. Ensuite, il force les élèves à mettre en pratique les
+13:1213 minutes et 12 secondesenseignements avec des devoirs et ils accompagnent leur métacognition en corrigeant les devoirs et en leur
+13:1913 minutes et 19 secondesexpliquant leurs erreurs. Et là, vous commencez peut-être à avoir un mauvais pressentiment. Les étudiants perçoivent l'étape de la pratique comme une corvée,
+13:2813 minutes et 28 secondesd'où le recours massif à Alia. Alors, est-ce que c'est vraiment anodin de court-circuiter une étape ? Quand un
+13:3613 minutes et 36 secondesélève utilise CH GPT pour rédiger sa copie, de fait, il est quasiment systématiquement incapable de donner la définition des mots qu'il emploie.
+13:4413 minutes et 44 secondesÇa peut donner au lycée des 15 assez facilement. Les cours de langues, ça peut donner des 20.
+13:5013 minutes et 50 secondesÇa fait gagner plusieurs heures en fait comme ça. Moi je peux pas faire autre chose en attendant. Là par exemple, j'ai eu 17 et demi sur 20 et le prof m'a dit que mon travail était très complet et
+13:5813 minutes et 58 secondesdes cris et assez sérieux. Sans que ça pété, not aura été divisé par de et ce qui est intéressant c'est que ça n'est pas uniquement un phénomène scolaire. Du côté [musique] des
+14:0714 minutes et 7 secondesdéveloppeurs, on commence à voir des managers s'alarm parce que les développeurs juniors ne seraient plus
+14:1414 minutes et 14 secondescodés. Voà en fait c'est un peu plus subtile que ça et je l'ai moi-même vécu avec Antoine qui est rentré à la MCORP
+14:2214 minutes et 22 secondesen tant que stagiaire. Antoine, il est ingénieur en project management mais contrairement à ce que le titre d'ingénieur peut laisser croire, il y a
+14:2914 minutes et 29 secondespas de formation approfondie en développement. Donc après ses études, il a décidé d'apprendre à coder en autodidacte. [musique] Il a commencé par des projets simples
+14:3814 minutes et 38 secondescomme créer des sites internet et après ses premiers projets, il s'est même lancé en freelance. Quand Lia est arrivé, ça a été le début d'une belle
+14:4714 minutes et 47 secondeshistoire d'amour. Lia lui a donné la confiance de tenter des projets encore plus ambitieux. Et assez logiquement, en prenant des projets de plus en plus
+14:5514 minutes et 55 secondescomplexes, Antoine a donc gagné en compétence.
+14:5814 minutes et 58 secondesBah par exemple, tu vois si sur un projet on me demande de faire une page de paiement et que moi j'ai jamais fait de page de paiement, [musique] je sais que avant de prendre le projet, je peux
+15:0715 minutes et 7 secondesdemander à chat GPT où est-ce que ça va m'emmener, quelle technologie faudra utiliser à peu près, c'est quoi le le dessous de l'iceberg ? Et je sais que
+15:1515 minutes et 15 secondesmême une fois le projet pris, bah j'auraiis cette aide à côté pour m'aiguiller et me guider dans les trucs un peu tricky. Sauf que quand je lui ai
+15:2315 minutes et 23 secondesconfié le développement d'un outil web qui impliquait d'utiliser à la fois View et Next, on a eu un petit problème.
+15:3015 minutes et 30 secondesAntoine s'est retrouvé avec une quarantaine de fichiers dont 90 % étaient écrits par Lia. Lui, il faisait
+15:3715 minutes et 37 secondesdes allers-retours entre l'interface web et l'éditeur de code à la manière d'un chef d'orchestre. Bla bla bla. Je code,
+15:4515 minutes et 45 secondesje code. Et donc je dis à ben ce boutonlà ça me va pas. J'aimerais que tu le déplaces de l'autre côté et que il soit en bleu euh quand je passe ma
+15:5315 minutes et 53 secondessouris dessus. Ces données là, j'aimerais que tu les traites différemment et que tu les affiches de telle manière ou que tu déclenches ça quand telle action est réalisée jusqu'à
+16:0216 minutes et 2 secondesce que et ben tout rentre dans le cahier des charges dans l'objectif qu'on s'est donné. Mais plus je demandais à Antoine de rajouter des fonctionnalités, plus ça
+16:1016 minutes et 10 secondesdevenait difficile pour lui jusqu'à un point où il s'est retrouvé à noyer sous une montagne de code illisible du code
+16:1816 minutes et 18 secondesgénéré par Ria. Impossible à débugger parce que beaucoup trop verbeux. On s'est retrouvé en réunion et pour diagnostiquer [musique]
+16:2516 minutes et 25 secondesle problème, j'ai commencé à poser des questions. Donc j'avance dans le projet, tout se passe bien jusqu'à ce qu'on arrive à un problème que Lia n'arrive pas à résoudre.
+16:3616 minutes et 36 secondesJe dis recommence, essaye une autre méthode, il y a rien à faire, on est dans une impasse. Et donc quand on est coincé comme ça, qu'est-ce qu'on fait ?
+16:4416 minutes et 44 secondesOn demande à Michaël. Michaell commence à me poser des questions sur [musique] le projet
+16:5016 minutes et 50 secondeset bon, on se rend compte que c'est très flou dans ma tête. J'ai pas compris les bases derrière le problème, les
+16:5816 minutes et 58 secondesfondamentaux du truc. Cette mésaventure, évidemment absolument pas grave avec Antoine [musique] semble confirmer ce qu'on soupçonne
+17:0517 minutes et 5 secondesdepuis le début. Lia permet d'obtenir des résultats mais sans apprendre et pire sans comprendre ce qu'on produit.
+17:1417 minutes et 14 secondesEt ce serait pas la première fois que un outil numérique a des effets de bord cachés. Quand on y pense, le GPS en
+17:2117 minutes et 21 secondestemps normal, quand vous découvrez un nouvel endroit, l'hippocampe s'active pour cartographier les lieux. Il active un réseau de neurones pour mémoriser
+17:2917 minutes et 29 secondeschaque point de repère. C'est pour ça que les taxis londoniens qui doivent connaître 25000 noms de rue par cœur ont
+17:3517 minutes et 35 secondesun hippocamp hypertrophié par rapport au reste de la population. Mais utiliser un GPS dispense l'hppocamp de travailler.
+17:4317 minutes et 43 secondesPas d'activation neuronale, pas de remémoration le soir, bref, pas de carte mentale. C'est ce qu'on appelle le
+17:5017 minutes et 50 secondesGoogle Effect. Avec internet, il y a plus besoin de connaître par cœur les dates de vie et de mort de l'Empire romain. Il suffit d'ouvrir une page
+17:5817 minutes et 58 secondesWikipédia pour le vérifier. En gros, avant Internet, l'hippocom devait activer et renforcer un réseau de neurones différent pour encoder chaque
+18:0618 minutes et 6 secondesinformation. Alors qu'aujourd'hui, il active un unique réseau qui mémorise Google et mon ami. Résultat, le jour où
+18:1418 minutes et 14 secondesvotre box tombe en pan, vous découvrez que vous êtes devenu un poisson rouge.
+18:1818 minutes et 18 secondesAlors après tout, est-ce que c'est si grave ? dans les faits. Une coupure de réseau, c'est rare, ça dure pas très longtemps. Sauf que le Google Effect a
+18:2718 minutes et 27 secondesun deuxième effet pervers parce que les infos qu'on stock dans notre mémoire organique, elles servent de matière première. Chaque fois qu'on réfléchit,
+18:3618 minutes et 36 secondesle cortex préfrontal sollicite l'hippocampe à la manière d'un bibliothécaire qui cherche une sélection de bouquins dans une immense bibliothèque. Il navigue dans les
+18:4518 minutes et 45 secondessouvenirs stockés dans le cerveau et une fois qu'il les a trouvé, il renvoie des paquets d'informations au cortex préfrontal. Mais [musique] plus on
+18:5318 minutes et 53 secondessous-traite notre mémoire à Google, moins il y a d'infos stocké dans la bibliothèque et moins l'hippocamp peut fournir de matière première à notre
+19:0019 minutescortex préfrontal pour penser. En bref, c'est quand même bien de savoir des trucs. Donc si on admet que [musique]
+19:0819 minutes et 8 secondesl'IA est aussi utilisé comme cerveau auxiliaire par des étudiants, des lycéens et même des collégiens, on a
+19:1519 minutes et 15 secondesdéjà une intuition que leur cerveau est en train de subir une sorte de Google effect. Mais puissance 1000.
+19:2119 minutes et 21 secondesEnfin, ça reste une hypothèse. Après tout, c'est débattable. Est-ce qu'on est en capacité de le prouver ? Et ben, des
+19:2919 minutes et 29 secondesgens se sont posés la question et ont réalisé une expérience. En juin 2025, le MIT publie une étude intitulée votre
+19:3719 minutes et 37 secondescerveau sur chat GPT, l'accumulation de la dette cognitive quand on utilise LIA pour écrire ses devoirs. En apparence,
+19:4519 minutes et 45 secondesl'expérience est simple. Les chercheurs ont recruté 54 cobailles entre 18 et 39 ans. Ils les répartissent en trois
+19:5219 minutes et 52 secondesgroupes de 18 personnes chacun et il demande à chaque groupe d'écrire un essai sur le sujet de son choix. Ce qui différencie les groupes, ce sont leurs
+20:0020 minutescontraintes. Le premier est obligé d'utiliser GPT4O sans aucune autre alternative, pas même Google. Le
+20:0820 minutes et 8 secondesdeuxième a accès à Internet pour utiliser n'importe quelle ressource mais surtout pas de LLM. Et le troisième, lui
+20:1520 minutes et 15 secondesn'a droit à rien, uniquement un logiciel de traitement de texte. C'est le groupe Brain Only. Chaque groupe fait trois
+20:2320 minutes et 23 secondessessions d'écriture espacé d'un mois. Et à chaque session, les chercheurs mesurent l'activité cérébrale des participants par électroencéphalographie.
+20:3120 minutes et 31 secondesEt évidemment, les participants avec le cerveau le moins actif, c'était les utilisateurs de GPT4. Ensuite vient le
+20:4020 minutes et 40 secondesgroupe avec internet tandis que le groupe Brain Only avait l'activité cérébrale la plus intense. Les auteurs
+20:4720 minutes et 47 secondesde l'étude parlent de dette cognitive pour les participants qui ont été assistés par les dev qui m'écoutent. Ça ressemble au concept de dette technique.
+20:5720 minutes et 57 secondesCette fâcheuse habitude qu'on a de résoudre un problème immédiat [musique] avec une méthode qui va déclencher une avalanche d'emmerde plus tard. En tout
+21:0521 minutes et 5 secondescas, cette étude semble confirmer nos intuitions les plus sombres. Les gains apparents sur les performances de Lia
+21:1221 minutes et 12 secondescachent potentiellement d'énormes lacunes et nous allons tous devenir débile.
+21:2021 minutes et 20 secondesÀ moins que et parce que là à ce stade, il y a une piste que on n'a pas encore exploré parce que les lycéens étudiants
+21:2821 minutes et 28 secondesou développeurs junior ont un truc en commun, c'est qu'ils ont pas eu l'opportunité de terminer leur apprentissage sans IA. Alors, qu'est-ce
+21:3521 minutes et 35 secondesqui se passerait si on confiait cet outil à une personne expérimentée ? Et ben là encore, j'ai trouvé ou plutôt
+21:4221 minutes et 42 secondesPerplexity à trouver une enquête étrange. 791 développeurs ont été interrogés sur leur manière d'utiliser
+21:4921 minutes et 49 secondesLIA. D'un côté, des débutants qui ont moins de 2 ans d'expérience et de l'autre des seniors avec plus de 10 ans de pratique dans les pattes. Et ce que
+21:5721 minutes et 57 secondescette enquête révèle est complètement contreintuitif.
+22:0122 minutes et 1 secondeCe sont les seiors qui utilisent le plus le code généré par Ria dans leur projet.
+22:0722 minutes et 7 secondesPar contre, il passe beaucoup plus de temps que les juniors à vérifier en détail le code généré par les assistants. Il l'inspectent, il le débug
+22:1522 minutes et 15 secondeset ainsi il se le réapproprie. En fait, les juniors se reposent sur l'IA comme une béquille alors que les seigneurs utilisent LIA comme une équipe de juniors qui serait à leur service.
+22:2722 minutes et 27 secondesEst-ce que vous voyez la nuance ? par exemple avec Antoine. Un peu plus tôt, je vous ai raconté comment il donnait des directives à son assistant IA à la
+22:3422 minutes et 34 secondesfaçon d'un chef d'orchestre qui dirige ses musiciens à la baguette. Sauf que le développement, ça n'est pas comme la direction d'orchestre, c'est plutôt
+22:4322 minutes et 43 secondescomme la cuisine. Dans un grand restaurant, le chef étoilé est toujours entouré d'une équipe de cuisiniers très hiérarchisé qu'on appelle une brigade.
+22:5322 minutes et 53 secondesTout en bas de la hiérarchie, il y a le comis de cuisine qui en fait ne cuisine pas. Il épluche les patates ou il nettoie le plan de travail. Au-dessus,
+23:0123 minutes et 1 secondeil y a le chef de partie qui ressemble un peu plus à l'idée qu'on se fait de cuisiner. Il maîtrise la cuisson des aliments, dresse les plats et dirige ses
+23:0923 minutes et 9 secondescomis d'une main de fer. Par contre, il est spécialisé par exemple dans les sauces ou les viandes. Vient ensuite le
+23:1623 minutes et 16 secondessous-chef ou seconde cuisine plus c'est le bras droit du chef étoilé. Il corrige les assaisonnements, il coordonne les différents chefs de parti et il s'occupe
+23:2423 minutes et 24 secondesde la gestion des stocks. Dans ce contexte très codifié, tout cuisinier qui espère devenir un grand chef étoilé
+23:3223 minutes et 32 secondesdoit commencer sa carrière en bas de l'échelle. D'abord comis, puis chef de partie et ainsi de suite. Et ben les
+23:4023 minutes et 40 secondesoutils de développement I comme curseur, copilote et autres claud code, ils sont un peu comme des comis et des chefs de partie. Allez, ils ont des vraies
+23:4823 minutes et 48 secondescompétences mais plus la tâche est complexe, plus il faut quelqu'un pour les encadrer. On peut dire que coder une page web, c'est comme éplucher les
+23:5723 minutes et 57 secondespatates. Produire un site e-commerce de quelques pages avec un panier et un bouton d'achat, c'est comme préparer une viande à la bonne cuisson avec la petite
+24:0524 minutes et 5 secondessauce qui va bien et développer une appli qui doit gérer des millions d'utilisateurs en même temps. Ça revient à diriger une brigade de 90 personnes
+24:1324 minutes et 13 secondespendant le coup de feu. Et ça pour l'instant Lia en est très loin et tant mieux. Mais quand Antoine a dû développer l'outil web que je lui avais
+24:2224 minutes et 22 secondesdemandé, il s'est retrouver à encadrer une brigade de cuisiniers IA sans être préalablement passé par tous les grades.
+24:3024 minutes et 30 secondesLà où un développeur seignore, c'est qu'il est comme le chef étoilé. Il est passé par tous les postes de la brigade et si vous lui mettez un flingue sur la
+24:3724 minutes et 37 secondestepe, il peut émincer les oignons à toute vitesse, c'est-à-dire pisser [musique] du code et s'ilia lui livre un code catastrophique, il va le voir, il
+24:4624 minutes et 46 secondesva le corriger. C'est cette polyvalence et cette vision à grande échelle qui manque au junior mais qui permet au senior de se lâcher sur le code généré
+24:5424 minutes et 54 secondesparia. Les dev senior finalement, ils ont respecté le cycle d'apprentissage, théorie, pratique, métacognition.
+25:0325 minutes et 3 secondes[musique] Et c'est parce que leurs connaissances sont profondément ancrées que Lia démultiplie leurs compétences au lieu de les atrophier. Mais du coup,
+25:1225 minutes et 12 secondescomment on fait pour que les juniors maîtrisent les fondamentaux du code, que les collégiens apprennent leur table des éléments et que les lycéens arrêtent de
+25:2025 minutes et 20 secondessous-traiter leur discertes de philo à Chat GPT ? [musique] Et ben, on combat le feu par le feu. Puisque Lia est omniprésente, autant faire d'elle votre
+25:3025 minutes et 30 secondestuteur particulier. Attention, il s'agit surtout pas de lui demander des réponses toutes prêtes. Ça reviendrait à utiliser l'IA pour du délestage cognitif et c'est précisément ce qu'on cherche à éviter.
+25:4025 minutes et 40 secondesAlors, pour que votre LM préféré passe en mode tuteur, il faut lui expliquer tout ça, lui dire que votre but c'est
+25:4825 minutes et 48 secondesd'apprendre une compétence et qu'il doit vous concocter une série d'exercices sans vous donner de suite les réponses. On a qu'à faire le test justement.
+25:5525 minutes et 55 secondes[musique]
+25:5625 minutes et 56 secondesJe sais pas vous, mais ça fait très longtemps que j'ai pas fait une division de tête, pas un truc évident genre 50/ 2 mais 874/
+26:0526 minutes et 5 secondes26. Et ben si on donne ce prompt à chat GPT, je veux faire un exercice simple et utiliser Lia comme un mentor blab blabla, donne-moi un exercice. C'est
+26:1326 minutes et 13 secondestrès intéressant car GPT s'exécute [musique] et me demande de calculer 874 par 26 mais ne peut pas s'empêcher de
+26:2026 minutes et 20 secondesdonner des indices. On dirait que tel quel ces sont très orientés vers le délestage cognitif. Et c'est pas étonnant quand on sait qu'elles sont
+26:2826 minutes et 28 secondesoptimisées pour minimiser l'effort humain. [musique] Mais en le forçant un peu avec des instructions, ça finit par marcher. Rien de plus. À toi de jouer.
+26:3726 minutes et 37 secondesÇa peut vous paraître un peu gadget d'utiliser chat GPT pour faire des exercices de math niveau CM1, sauf que vous pouvez utiliser cette méthode pour des tâches beaucoup plus ambitieuses.
+26:4626 minutes et 46 secondesQuand on y pense, c'est une opportunité inédite dans l'histoire de l'humanité.
+26:5026 minutes et 50 secondesPendant des siècles, avoir un professeur particulier était un luxe. Mais aujourd'hui, avec les bons promptes, [musique] vous pouvez transformer votre
+26:5726 minutes et 57 secondesLLM préféré en précepteur comme si vous étiez un aristocrate italien à [musique] la Renaissance. Alors oui, vous allez pas pouvoir apprendre l'escalade ou le
+27:0627 minutes et 6 secondesKite surf avec Chat GPT, mais pour toutes les compétences qui reposent sur du texte, des calculs ou du code, c'est révolutionnaire. Le sujet qui fâche,
+27:1527 minutes et 15 secondesc'est la question de la fiabilité [musique] des IA. On a vu que leur principal problème c'était leurs hallucinations. Pour des raisons structurelles, c'est assez peu probable
+27:2327 minutes et 23 secondesqu'elles disparaissent totalement. Mais rien que chez Open AI, le taux d'hallucination a été divisé par 8. Pour une recherche sur un sujet médical, on
+27:3127 minutes et 31 secondesest passé de 40 % d'hallucination chez GPT 3.5 à 5 % sur GPT5. Et puis la présence d'hallucination, c'est
+27:3927 minutes et 39 secondespeut-être pas si grave. À partir du moment où les gens le savent, ça les oblige à utiliser leur esprit critique.
+27:4527 minutes et 45 secondesMalgré ce potentiel révolutionnaire, il y a encore beaucoup de profs qui sont opposés à la généralisation des tuteurs IA. Alors, est-ce que cette méfiance est
+27:5427 minutes et 54 secondesvraiment rationnelle ? Du côté de la recherche, on commence à avir des données fascinantes sur l'effet de ces tuteurs. [musique] Des chercheurs
+28:0228 minutes et 2 secondesd'Hvard ont notamment utilisé GPT4 pour concevoir un assistant spécialisé dans l'enseignement de la physique PS2 PAL.
+28:1028 minutes et 10 secondesEt ces directives incluent le fait de favoriser l'engagement actif des élèves, de s'adapter à leur charge cognitive et de promouvoir [musique]
+28:1928 minutes et 19 secondesun growth mindset, c'est-à-dire la mentalité de croissance. Alors, la mentalité de croissance, c'est le fait
+28:2628 minutes et 26 secondesde ne pas avoir une conception figée de soi-même et de ses compétences. Souvent, un élève qui se sent pas à l'aise avec une matière développe la croyance qu'il
+28:3428 minutes et 34 secondesest pas doué dans cette matière et qu'il peut rien y faire. C'est ce qu'on appelle le fixed mindset, une vision figée de soi-même, délétaire pour
+28:4328 minutes et 43 secondesl'apprentissage. La mentalité de croissance, au contraire, c'est la certitude qu'on peut progresser malgré les difficultés initiales qu'on
+28:5028 minutes et 50 secondesrencontre. Favoriser l'engagement des élèves, s'adapter à leur charge mentale ou favoriser la mentalité de croissance, c'est que des trucs qu'un prof humain
+28:5728 minutes et 57 secondespeut faire. Mais là où l'humain atteint sa limite, c'est sur la personnalisation. Un enseignant doit jongler avec tout un groupe et imposer
+29:0529 minutes et 5 secondesun rythme unique à sa classe alors que PS2 PAL [musique] peut adapter son rythme à chaque élève. Alors que montrent les résultats de l'étude ? Et
+29:1429 minutes et 14 secondesbien ils sont spectaculaires. Les élèves qui ont bénéficié de pièes de PAL ont fait plus de progrès plus rapidement et ils étaient plus concentré pendant les
+29:2329 minutes et 23 secondescours. En fait, les seules dimensions où Lia est execo avec l'enseignement humain, c'est sur la confiance en soi des élèves et sur le plaisir ressenti
+29:3129 minutes et 31 secondespendant les leçons. On a donc un tuteur IA qui fait aussi bien que les profs voie mieux, tout en ayant l'avantage de pouvoir gérer un nombre d'élèves
+29:4029 minutes et 40 secondesillimités. Ça ressemble au singral de l'enseignement. Pourtant, ça n'est pas ce que disent les créateurs de PS2 PAL.
+29:4829 minutes et 48 secondesEn fait, si cette étude a d'aussi bons résultats, c'est grâce à son protocole.
+29:5229 minutes et 52 secondesLe modèle est entraîné exprès pour enseigner la mécanique des fluides avec des promptes complexes rédigées par des profs de physique. Donc même quand les
+30:0130 minutes et 1 secondeétudiants sont en tête à tête avec le tutoria, il y a un cadre qui est posé en amont avec une véritable progression pédagogique. Mais dans les autres
+30:1030 minutes et 10 secondesétudes, quand on laisse les élèves apprendre la physique avec un GPT classique sans préparation ni encadrement, ils mettent
+30:1730 minutes et 17 secondessystématiquement leur cortex préfrontal sur pause. Il copicolent les énoncés, ne vérifient pas les réponses et au final
+30:2530 minutes et 25 secondesapprennent moins bien qu'avec les enseignants humains. C'est ça en fait la plus grosse limite des tuteurs IA. Les
+30:3130 minutes et 31 secondesutiliser de façon efficace demande de la volonté, ce qui n'est pas le cas du prof qui impose son autorité aux élèves tel
+30:3930 minutes et 39 secondesun proxy de l'autodiscipline. Alors que l'IA, vous pouvez très facilement la manipuler. Si celle de votre école est
+30:4630 minutes et 46 secondesbridée, vous n'êtes qu'à un nouvel onglet d'en avoir une autre. Et surtout la vraie raison n'est pas technique mais
+30:5330 minutes et 53 secondessociale. Contrairement à votre mentor ou votre prof, vous ne vous sentirez jamais redevable devant elle. Ça crée un
+31:0031 minutesparadoxe catastrophique parce que sur le papier, les LLM sont des outils parfaitement égalitaires. Que vous soyez
+31:0731 minutes et 7 secondesle petitfils de Bernard Arnaud ou la fille d'un immigré ukrainien qui vient d'arriver en France, si vous avez un smartphone, vous avez accès à une IIA.
+31:1731 minutes et 17 secondesSauf que vous aurez constamment deux chemins. Celui de la béquille qui tend vers la lobotomie du cerveau et celui du
+31:2431 minutes et 24 secondestuteur qui chaque jour vous rendra un peu meilleur. Le futur risque donc d'être extrêmement inégalitaire. D'un
+31:3231 minutes et 32 secondescôté, ceux qui connaissent l'impact de l'IA sur le cerveau et prennent la décision de sacrifier l'efficacité pour
+31:3831 minutes et 38 secondesprivilégier leur propre apprentissage et de l'autre ce qui cède aux sirènes de la gratification immédiate mais accumulent
+31:4631 minutes et 46 secondesles lacunes jusqu'à devenir complètement lobotomisé. Et ça vaut aussi pour les entreprises d'ailleurs celles qui vont privilégier le rendement immédiat au
+31:5531 minutes et 55 secondesdétriment du cerveau de leurs employés et celles qui auront une vision long terme. C'est entant de penser qu'on fera partie des élus. Mais le problème c'est
+32:0532 minutes et 5 secondesque on est très peu à avoir de la volonté. Il suffit de comparer le nombre de gens qui prennent l'ascenseur avec ceux qui se forcent à prendre les escaliers. La team escalier est plutôt
+32:1432 minutes et 14 secondesminoritaire [musique] et c'est normal parce que la paresse ça n'est pas un bug, c'est une fonctionnalité. Des centaines de
+32:2132 minutes et 21 secondesmilliers d'années d'évolution ont optimisé notre cerveau pour qu'il soit éconôme. C'est pour ça qu'il prend des raccourcis dès que possible parce que réfléchir ça consomme de l'oxygène et du
+32:3132 minutes et 31 secondesglucose. Le truc c'est que avec Lia cette paresse peut prendre une courbe vertigineuse. On parle plus de stocker
+32:3832 minutes et 38 secondesde l'info dans des pages Wikipédia, de troquer notre sens de l'orientation pour un GPS ou déléguer des calculs à des fichiers Excel. Là, on peut sous-traiter
+32:4632 minutes et 46 secondesle moindre processus mental un peu exigeant parce que c'est notre nature profonde de chercher la facilité. Alors,
+32:5432 minutes et 54 secondessi on doit lutter contre notre tendance ancestrale à l'apparesse, [musique] il faut peut-être chercher la solution dans des vieilles recettes de grand-mère.
+33:0233 minutes et 2 secondes[musique] À l'école, on dispose déjà d'un système pour forcer les apprenants à faire des efforts. Ça s'appelle les devoirs sur table. [musique] Attention,
+33:1033 minutes et 10 secondesles devoirs à l'ancienne avec juste papier et stylo. Et un exemple de son utilité, c'est ce qui s'est passé pour le concours de médecine belge de 2025.
+33:2033 minutes et 20 secondesEn Belgique Flamande, il s'est déroulé pour la première fois sur ordinateur.
+33:2433 minutes et 24 secondesRésultat, le taux de réussite au concours est étrangement passé de 19 % en 2024 [musique] à 47 %.
+33:3333 minutes et 33 secondesPotentiellement des milliers d'apprentis médecins qui ont fraudé. Mais en walloni, ils n'ont pas eu ce problème parce que le concours se déroule à l'ancienne sans support numérique.
+33:4233 minutes et 42 secondesAlors, au risque de passer pour un boomer, je suis persuadé que les examens avec papier et crayon, c'est en fait une solution d'avenir. C'est de la pure
+33:5133 minutes et 51 secondesmanipulation psychologique. Après [musique] une journée de cours, vous avez zéro motivation pour faire vos exos. Mais si je vous apprends que vous
+33:5933 minutes et 59 secondesavez un devoir surveillé sans assistance
+34:0134 minutes et 1 seconde[musique]
+34:0134 minutes et 1 secondedans 3 jours, ce futur potentiellement désagréable où vous avez un zéro pointé vous donne instantanément la motivation
+34:0934 minutes et 9 secondesnécessaire. En tout cas sur moi, c'est ce qui marcherait. J'ai testé d'ailleurs une version radicale de cette solution
+34:1634 minutes et 16 secondesavec Antoine. Pendant 3 mois, je lui ai interdit d'utiliser le moindre LLM, une véritable cure de désintoxication qui a
+34:2534 minutes et 25 secondesfait chuter sa productivité de façon extrêmement frustrante. Au départ, tu souffles un peu du nez parce que perdre entre guillemets de tr semaines, [musique] c'est pas très satisfaisant.
+34:3434 minutes et 34 secondesSurtout que les résultats pour moi, c'est super important. Je suis orienté résultat. Si on reprend nos trois piliers de l'apprentissage, Antoine a
+34:4134 minutes et 41 secondesété obligé de lire de la documentation avant de commencer à coder, autrement dit de se bouffer toute la théorie que Lia lui avait jusque-là permis d'éviter.
+34:5134 minutes et 51 secondesEnsuite, il a dû coder lui-même, c'est-à-dire se confronter à la pratique au lieu de la sous-traiter à Lia. un véritable exercice de remémoration qui
+34:5934 minutes et 59 secondeslui a permis d'ancrer donc ses connaissances et cerise sur le gâteau.
+35:0435 minutes et 4 secondesChaque fois qu'il était bloqué, [musique] il a dû retourner dans la doc et chercher les bugs ligne par ligne, ce qui est un vrai exercice de métacognition où chaque hypothèse
+35:1235 minutes et 12 secondesfaisait se trémousser ses neurones d'opinergique. Après ces 3 mois, on a réintroduit Lia petit à petit. Et non
+35:2035 minutes et 20 secondesseulement Antoine était monté en compétence, mais en plus il avait retrouver du plaisir à coder. Quand tu commences à embarquer de lien un peu
+35:2935 minutes et 29 secondesdans ton code, à lui faire écrire une partie du projet, bah quand tu reviens chez toi le soir, tu es plus tu as plus ce truc de j'ai
+35:3735 minutes et 37 secondescodé telle partie du site, j'ai codé telle fonctionnalité, [musique] j'ai créé ça parce que tu sais plus à quel point toi tu as créé a créé. Tu sais pas
+35:4735 minutes et 47 secondestu sais pas quelle partie t'appartient encore. À la limite, tu as presque juste managé une IA en en la recadrant de
+35:5435 minutes et 54 secondestemps en temps. Et finalement, qu'est-ce qui t'appartient encore dans le projet ?
+35:5935 minutes et 59 secondesTu es devenu tu es devenu dépendant de l'outil. Il y a ce truc de [musique] quand c'est toi qui l'a fait, bah tu as un énorme plaisir à finalement assembler
+36:0736 minutes et 7 secondesles pièces du puzzle que ton système [musique] il tourne parfaitement comme tu l'as pensé et tu es super fier de
+36:1436 minutes et 14 secondesl'avoir créé toi et tu as qu'une envie, c'est continuer à bosser dessus.
+36:2336 minutes et 23 secondesAlors oui, cette histoire de cure de désintoxe avec Antoine, ça peut sembler extrême mais en fait ça illustre quelque chose de plus profond.
+36:3136 minutes et 31 secondesPendant des millénaires, l'humanité a progressé en se confrontant à la difficulté. [musique] C'est l'effort qui sculpte le cerveau,
+36:3836 minutes et 38 secondespas le résultat. Et là, pour la première fois de notre histoire, on a un outil capable d'éliminer presque toute
+36:4536 minutes et 45 secondesfriction cognitive. On aurait pu vous parler des autres menaces. L'empreinte carbone des data [musique] center, le pillage de la propriété intellectuelle,
+36:5336 minutes et 53 secondesla souveraineté numérique ou les métiers qui disparaissent. Tout ça est réel.
+36:5836 minutes et 58 secondesMais on a choisi de se concentrer sur le cerveau parce que le cerveau, c'est la racine. Une société qui ne sait plus
+37:0637 minutes et 6 secondesformer ses enfants à penser. Elle peut avoir toutes les lois, tous les brevets et toutes les éoliennes du monde. Elle
+37:1337 minutes et 13 secondess'effondre quand même. L'éducation, c'est pas un secteur parmi d'autres.
+37:1737 minutes et 17 secondesC'est le socle. C'est là qu'on fabrique ceux qui vont hériter de tout le reste.
+37:2337 minutes et 23 secondesDonc non, Li ne va pas nous rendre stupide. On va se rendre stupide tout [musique] seul. Si on choisit systématiquement le chemin le plus
+37:3137 minutes et 31 secondescourt. La bonne nouvelle c'est que c'est un choix et comme tous les choix il se fait chaque jour à chaque prompte.
+37:3937 minutes et 39 secondesUtilisé l'IA comme une béquille ou comme un sperring partner. Déléguer sa pensée ou l'aiguiser. Au fond, la question n'a
+37:4837 minutes et 48 secondesjamais été de savoir si Chat GPT [musique] était intelligent. c'est de savoir si nous on veut encore le rester.

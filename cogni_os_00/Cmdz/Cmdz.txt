@@ -1,0 +1,11 @@
+# installer pytest pour la suite de tests
+pip install pytest
+
+# exécuter les tests
+pytest tests/ -v
+
+# ingérer les fichiers .txt/.pdf depuis le dossier articles/
+python -m cogni_os_00.ingest
+
+# exemple d'utilisation interactive
+python -c "from cogni_os_00.interface import consulter; avis=consulter('Que sait-on du sevrage néonatal ?'); print(avis)"

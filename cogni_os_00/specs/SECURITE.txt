@@ -1,0 +1,226 @@
+SPEC : SECURITE_MAX
+========================================================================
+Statut    : À implémenter
+Priorité  : 1 (toute la suite dépend que ce socle soit sain)
+Cible     : COGNI-OS_00 — package cogni_os_00/
+Auteur    : audit du 2026-07-06
+
+
+1. CONTEXTE
+-----------
+COGNI-OS_00 est un système local 100% hors-ligne stockant savoirs et
+articles dans une base SQLite unique. L'audit du 2026-07-06 a relevé
+plusieurs fragilités de sécurité et de robustesse, à corriger en
+premier car elles définissent le socle sur lequel reposeront les
+chantiers ultérieurs (scoring FTS, jointure savoir↔article, lexique
+étendu). Ce document liste les corrections de sécurité prioritaires,
+pas les améliorations fonctionnelles.
+
+
+2. PROBLEMES IDENTIFIES
+-----------------------
+P1. Ingest sans borne de taille
+    Fichiers .txt lus entièrement en mémoire via Path.read_text().
+    Fichiers .pdf accumulés via "\n".join(pages_texte) puis chunks
+    insérés un par un, avec un commit() par chunk.
+    Conséquence : un fichier de plusieurs centaines de Mo bloque ou
+    tue le process ; sur 10 000 chunks, on génère 10 000 transactions
+    SQLite inutiles.
+
+P2. Ingest sans validation de contenu
+    _parse_fichier() accepte un fichier sans en-tête SOURCE/DATE et
+    lui attribue silencieusement source="inconnue" + date du jour.
+    Un fichier malveillant ou corrompu peut ainsi passer pour récent
+    et non sourcé sans aucun signalement à l'opérateur.
+    Conséquence : pollution de la base, perte de confiance dans la
+    chronologie, faux positifs sur les tris par date.
+
+P3. Doublon silencieux d'ingest
+    ingest_fichier() ré-insère le même fichier à chaque exécution,
+    sans détecter qu'il a déjà été importé. Seul le nom du fichier
+    est conservé (fichier_origine) ; pas d'empreinte du contenu.
+    Conséquence : base gonflée, FTS ralenti, doublons visibles par
+    l'utilisateur qui ne sait pas qu'il a ré-importé.
+
+P4. Connexion SQLite non fermée sur exception
+    Dans ingest_dossier() et memory.py, get_connection() ouvre une
+    connexion qui n'est refermée qu'en fin de fonction. Une exception
+    en cours de boucle laisse la connexion ouverte (fuite descripteur
+    SQLite, risque de lock sur le fichier .db).
+    Conséquence : sur ingest long ou interrompu, fichier .db verrouillé
+    au prochain lancement, obligeant à redémarrer ou à supprimer le
+    .db manuellement.
+
+P5. Fichier faire_ingest.py à la racine utilise un chemin de base
+    différent de celui par défaut.
+    python -m cogni_os_00.ingest écrit dans cogni_os_00/cogni_os_00.db
+    (relatif au package), tandis que faire_ingest.py écrit à la
+    racine du projet.
+    Conséquence : confusion, deux bases possibles selon la méthode,
+    perte de données silencieuse si l'opérateur alterne.
+
+P6. Pas de dossier tests/ minuscule fantôme à la racine
+    Le dossier tests/ (minuscule) à côté de Tests/ (majuscule) n'est
+    pas détecté par pytest sur Windows-insensible-casse, mais
+    l'est sur Linux/macOS. Risque que des tests "perdus" s'exécutent
+    ailleurs ou qu'un nouveau contributeur ajoute un fichier au
+    mauvais endroit.
+
+P7. Pas de logs des opérations d'ingest
+    Aucune trace persistante de ce qui a été ingéré, quand, par qui.
+    En cas d'incident (fichier suspect, doublon, erreur silencieuse),
+    aucune piste d'audit.
+
+
+3. SOLUTION PROPOSEE
+--------------------
+Sept corrections indépendantes, ordonnées par criticité décroissante.
+Chacune a ses propres critères d'acceptation et peut être livrée
+séparément, mais le lot forme un tout cohérent à appliquer d'un coup.
+
+S1. Borne de taille à l'ingest (P1)
+    - Constante MAX_TAILLE_FICHIER_OCTETS = 50_000_000 (50 Mo) dans
+      ingest.py, justifiée par : au-delà, pypdf commence à montrer
+      des instabilités et un .txt de 50 Mo est déjà 50× ce qu'on
+      a en pratique.
+    - Constante MAX_CHUNKS_PAR_FICHIER = 5000.
+    - Avant lecture : chemin.stat().st_size, ValueError si dépassement.
+    - Pendant la lecture : compteur de chunks, ValueError si dépassement.
+    - Message d'erreur explicite nommant le fichier et la taille.
+
+S2. Validation stricte de l'en-tête .txt (P2)
+    - Distinguer deux cas : fichier .txt avec en-tête valide
+      (source + date parsée OK) et fichier sans en-tête.
+    - Nouveau mode "strict" : si --strict est passé, fichier sans
+      en-tête valide => ValueError, ingestion refusée.
+    - Mode par défaut conservé : fichier sans en-tête accepté avec
+      source="inconnue" et date=Date.today(), MAIS log d'avertissement
+      explicite "[AVERTISSEMENT] pas d'en-tête SOURCE/DATE, valeurs
+      par défaut utilisées" + ajout d'un champ source_a_verifier=1
+      en base pour permettre un filtrage ultérieur.
+    - Aucune rétrocompatibilité cassée : le mode par défaut reste
+      indulgent, le mode strict est opt-in.
+
+S3. Déduplication par empreinte (P3)
+    - Colonne contenu_hash TEXT dans la table articles, calculée
+      via hashlib.sha256 sur le texte normalisé (strip + NFC unicode).
+    - Index unique sur (fichier_origine, contenu_hash) pour empêcher
+      le double import du même contenu.
+    - ingest_fichier() calcule l'empreinte par chunk, ignore les
+      chunks déjà présents, retourne un rapport
+      {inseres: N, ignores: M, fichier: nom}.
+    - Migration : la colonne est ajoutée via ALTER TABLE IF NOT
+      EXISTS (SQLite ne supporte pas IF NOT EXISTS sur ADD COLUMN,
+      donc try/except sur l'erreur "duplicate column name").
+
+S4. Connexion SQLite fermée sur exception (P4)
+    - Refactor : chaque fonction qui ouvre une connexion utilise
+      le pattern context manager.
+      with get_connection(db_path) as conn: ...
+    - get_connection() devient un générateur (@contextmanager) OU
+      reste une fonction simple et chaque appelant utilise
+      try/finally. Préférer @contextmanager pour la lisibilité.
+    - Tests : conftest.py mis à jour pour utiliser le context
+      manager, et un test dédié vérifie qu'une exception en
+      cours d'ingest n'empêche pas la réouverture de la base.
+
+S5. Unification du chemin de base (P5)
+    - DB_PATH dans store.py reste l'autorité (cogni_os_00/cogni_os_00.db).
+    - faire_ingest.py à la racine est supprimé.
+    - Documentation (CLAUDE.md + README.md) ne mentionne plus que :
+        python -m cogni_os_00.ingest
+    - Le script __main__ de ingest.py est conservé tel quel.
+
+S6. Suppression du dossier tests/ fantôme (P6)
+    - Vérifier que tests/ minuscule à la racine est vide ou ne
+      contient rien d'utile.
+    - Si vide : suppression.
+    - Si non vide : déplacer le contenu vers Tests/ puis supprimer
+      tests/.
+
+S7. Journal d'ingest (P7)
+    - Nouvelle table ingest_log dans la même base SQLite :
+        id INTEGER PK
+        date TEXT NOT NULL
+        fichier TEXT NOT NULL
+        action TEXT NOT NULL  -- 'importe' / 'ignore_doublon' /
+                               -- 'refuse_taille' / 'refuse_entete'
+        details TEXT
+    - Chaque action d'ingest écrit une ligne.
+    - Aucune dépendance externe (pas de logging stdlib vers fichier,
+      tout en base pour rester cohérent avec l'architecture).
+
+
+4. CRITERES D'ACCEPTATION
+-------------------------
+CA1. Un fichier .txt de 60 Mo lève ValueError avec message contenant
+     la taille constatée et la limite.
+CA2. Un fichier .pdf de 60 Mo lève ValueError idem.
+CA3. Un fichier qui produirait plus de 5000 chunks lève ValueError
+     avant la 5001e insertion.
+CA4. ingest_fichier() appelé deux fois sur le même fichier insère
+     la première fois et ignore tous les chunks la deuxième fois.
+CA5. Sans --strict, un .txt sans en-tête est ingéré avec un log
+     d'avertissement et source_a_verifier=1 sur les chunks concernés.
+CA6. Avec --strict, un .txt sans en-tête lève ValueError, aucun
+     chunk inséré.
+CA7. Une exception levée pendant ingest_dossier() sur le fichier N
+     n'empêche pas de relancer immédiatement un nouvel ingest :
+     pas de "database is locked".
+CA8. python -m cogni_os_00.ingest depuis n'importe quel répertoire
+     écrit dans cogni_os_00/cogni_os_00.db du package, pas ailleurs.
+CA9. Le dossier tests/ minuscule n'existe plus à la racine.
+CA10. La table ingest_log existe après init_db() et reçoit une
+     ligne par action d'ingest.
+CA11. Tous les tests existants (pytest Tests/ -v) continuent de
+     passer après chaque commit individuel, pas seulement en fin
+     de lot.
+CA12. Un test dédié Tests/test_securite.py couvre CA1 à CA10.
+
+
+5. HORS-SCOPE (NE PAS TRAITER ICI)
+----------------------------------
+- Scoring FTS / ranking des résultats : chantier séparé.
+- Jointure savoir↔article : chantier séparé.
+- Amélioration du lexique (stemming, lemmatisation) : chantier séparé.
+- Enrichissement de memory.py vers les savoirs : chantier séparé.
+- Migration memory.py vers context manager : traité ici (S4) car
+  c'est de la sécurité de connexion, pas une feature mémoire.
+- Chiffrement du fichier .db : non demandé, et SQLite local non
+  partagé ne le justifie pas. À réévaluer si export multi-device.
+
+
+6. RISQUES & MITIGATIONS
+------------------------
+R1. La migration ALTER TABLE en S3 peut échouer sur une base
+    existante. Mitigation : try/except explicite + test dédié
+    sur base existante.
+R2. Le sha256 sur chaque chunk ajoute ~1ms par chunk. À 5000
+    chunks max par fichier, négligeable (<5s).
+R3. Le mode strict (S2) casse le comportement par défaut. Mitigation :
+    opt-in, documenté dans --help et dans CLAUDE.md.
+R4. La suppression de faire_ingest.py peut surprendre un utilisateur
+    qui l'avait dans ses habitudes. Mitigation : note explicite dans
+    le message de commit et dans le CHANGELOG.
+
+
+7. ORDRE D'IMPLÉMENTATION SUGGÉRÉ
+----------------------------------
+1. S6 (suppression tests/ minuscule)        — trivial, 1 minute
+2. S5 (suppression faire_ingest.py)        — trivial
+3. S1 (bornes de taille)                   — simple
+4. S2 (validation en-tête)                 — simple
+5. S3 (déduplication)                      — moyenne (migration)
+6. S4 (context manager)                    — moyenne (refactor)
+7. S7 (journal d'ingest)                   — simple
+
+À chaque étape : test dédié, vérification pytest Tests/ -v.
+
+
+8. NOTES
+--------
+- Le chiffrage du score confiance n'est pas altéré par ce chantier.
+- Aucun changement de l'API publique (consulter(), Verdict, etc.).
+- Aucune dépendance externe ajoutée.
+- Le français est maintenu pour commentaires, docstrings, identifiants
+  métier, conformément à CLAUDE.md.

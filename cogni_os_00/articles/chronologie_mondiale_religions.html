@@ -1,0 +1,121 @@
+
+<h2 class="sr-only">Chronologie mondiale des religions — de 300 000 BP à aujourd'hui</h2>
+<style>
+.era-tab{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.era-btn{padding:5px 12px;border-radius:20px;font-size:12px;cursor:pointer;border:0.5px solid var(--border);background:transparent;color:var(--text-secondary);transition:all .15s;white-space:nowrap}
+.era-btn.active{background:var(--bg-accent);color:var(--text-accent);border-color:var(--border-accent)}
+.era-btn:hover:not(.active){border-color:var(--border-strong);color:var(--text-primary)}
+.rel-list{list-style:none;margin:0;padding:0}
+.rel-item{display:flex;gap:10px;padding:8px 8px;border-radius:var(--radius);cursor:pointer;align-items:flex-start;transition:background .1s;border-bottom:0.5px solid var(--border)}
+.rel-item:last-child{border-bottom:none}
+.rel-item:hover{background:var(--surface-1);border-color:transparent}
+.rel-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:5px}
+.rel-date{font-size:11px;color:var(--text-muted);min-width:82px;flex-shrink:0;padding-top:2px;line-height:1.3}
+.rel-body{flex:1}
+.rel-name{font-size:13px;font-weight:500;color:var(--text-primary);line-height:1.3}
+.rel-desc{font-size:11px;color:var(--text-secondary);margin-top:2px;line-height:1.4}
+.rel-reg{font-size:10px;margin-top:2px;opacity:0.85}
+.badge{font-size:9px;padding:1px 5px;border-radius:8px;background:var(--bg-warning);color:var(--text-warning);margin-left:5px;font-weight:400;vertical-align:middle}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin-bottom:14px;padding:9px 12px;background:var(--surface-1);border-radius:var(--radius);border:0.5px solid var(--border)}
+.leg{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--text-secondary)}
+.ldot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+.meta{font-size:11px;color:var(--text-muted);margin-bottom:8px;padding-left:2px}
+</style>
+
+<div class="legend">
+  <div class="leg"><span class="ldot" style="background:#D85A30"></span>Proche-Orient · Perse</div>
+  <div class="leg"><span class="ldot" style="background:#1D9E75"></span>Inde · Asie du Sud</div>
+  <div class="leg"><span class="ldot" style="background:#378ADD"></span>Extrême-Orient</div>
+  <div class="leg"><span class="ldot" style="background:#7F77DD"></span>Méditerranée · Europe</div>
+  <div class="leg"><span class="ldot" style="background:#EF9F27"></span>Égypte · Afrique</div>
+  <div class="leg"><span class="ldot" style="background:#888780"></span>Préhistorique · Global</div>
+</div>
+
+<div class="era-tab" id="era-tabs"></div>
+<div class="meta" id="meta"></div>
+<ul class="rel-list" id="rel-content"></ul>
+
+<script>
+const D={
+'Préhistoire':[
+  {d:'~300 000 BP',n:'Homo naledi',t:'Dépôt possible de corps — Rising Star Cave. Le plus ancien candidat rituel connu',r:'Afrique',c:'#888780',s:true},
+  {d:'~120 000 BP',n:'Sépultures néandertaliennes',t:'Shanidar, La Chapelle-aux-Saints — intentionnelles? Les fleurs de Shanidar : peut-être un animal fouisseur',r:'Eurasie',c:'#888780',s:true},
+  {d:'~75 000 BP',n:'Grotte du Python',t:'Tsodilo Hills, Botswana — possible rituel chamanique le plus ancien documenté',r:'Afrique',c:'#888780',s:true},
+  {d:'~43 000 BP',n:'Homme-Lion',t:'Hohlenstein-Stadel — premier hybride humain-animal. Conscience symbolique établie',r:'Europe',c:'#7F77DD',s:false},
+  {d:'~36 000 BP',n:'Grotte Chauvet',t:'Peintures pariétales complexes — contexte rituel probable. David Lewis-Williams : états modifiés',r:'Europe',c:'#7F77DD',s:false},
+  {d:'~28 000 BP',n:'Vénus figurines',t:'Willendorf, Dolní Věstonice — fertilité? Chamanisme? Identité? Débat ouvert',r:'Europe',c:'#7F77DD',s:true},
+  {d:'~17 000 BP',n:'Lascaux',t:'Art rupestre — scène du puits : chamane blessé? Premier récit narratif?',r:'France',c:'#7F77DD',s:false},
+  {d:'~9 600 BCE',n:'Göbekli Tepe ⚡',t:'Premier temple connu — 2 000 ans AVANT l\'agriculture. Renverse le modèle classique société→religion',r:'Anatolie',c:'#D85A30',s:false},
+  {d:'~7 000 BCE',n:'Çatalhöyük',t:'Sépultures sous les maisons, crânes peints, proto-déesse-mère — 10 000 habitants sans hiérarchie visible',r:'Anatolie',c:'#D85A30',s:false},
+],
+'Antiquité':[
+  {d:'~3 500 BCE',n:'Religion sumérienne',t:'Premiers textes cunéiformes — Anu, Enlil, Inanna. Dieux = forces naturelles personnifiées. Mythe du Déluge (avant Noé)',r:'Mésopotamie',c:'#D85A30',s:false},
+  {d:'~3 100 BCE',n:'Religion égyptienne',t:'Pharaon divin, Ma\'at (ordre cosmique), mort-résurrection — Osiris, Isis, Horus. Dure 3 000 ans sans rupture majeure',r:'Égypte',c:'#EF9F27',s:false},
+  {d:'~2 600 BCE',n:'Civilisation de l\'Indus',t:'Proto-Shiva sur les sceaux, grands bains rituels — liens avec l\'hindouisme futurs, non démontrés',r:'Inde',c:'#1D9E75',s:true},
+  {d:'~2 000 BCE',n:'Védisme',t:'Rig-Véda — hymnes aux dieux naturels, sacrifice (yajna), soma psychoactif. Racine de l\'hindouisme',r:'Inde',c:'#1D9E75',s:false},
+  {d:'~2 000 BCE',n:'Religion cananéenne',t:'Baal, Astarté, El — matrice directe du monothéisme hébreu. Yhwh = El cananéen au départ',r:'Levant',c:'#D85A30',s:false},
+  {d:'~1 500 BCE',n:'Zoroastrisme',t:'Zarathoustra — premier grand dualisme moral Bien/Mal, eschatologie, jugement dernier. Influence sur judaïsme, islam, christianisme',r:'Perse',c:'#D85A30',s:false},
+  {d:'~1 200 BCE',n:'Judaïsme primitif',t:'Exode, Alliance — passage progressif du polythéisme (Yhwh parmi d\'autres dieux) au monothéisme strict',r:'Levant',c:'#D85A30',s:false},
+  {d:'~800 BCE',n:'Religion grecque',t:'Panthéon olympien, mystères d\'Éleusis (états modifiés?), oracle de Delphes, récit du Déluge de Deucalion',r:'Grèce',c:'#7F77DD',s:false},
+  {d:'~700 BCE',n:'Religion nordique',t:'Odin (chamane), Thor, Valhalla — fataliste, guerrière, chamanique. Ragnarök : fin et renaissance du monde',r:'Europe',c:'#7F77DD',s:false},
+],
+'Âge Axial':[
+  {d:'~800 BCE',n:'Upanishads',t:'Brahman = Atman — l\'universel et l\'individuel sont identiques. Karma, samsara, moksha. Révolution intérieure',r:'Inde',c:'#1D9E75',s:false},
+  {d:'~600 BCE',n:'Jaïnisme',t:'Mahavira — ahimsa (non-violence) radicale envers tout être vivant. Anekantavada : la réalité a plusieurs faces',r:'Inde',c:'#1D9E75',s:false},
+  {d:'~600 BCE',n:'Judaïsme classique',t:'Exil babylonien — codification Torah, monothéisme absolu, messianisme, synagogue sans Temple',r:'Levant',c:'#D85A30',s:false},
+  {d:'~563 BCE',n:'Bouddhisme',t:'Siddhartha — 4 Nobles Vérités, Voie Médiane, nirvana. Pas de dieu créateur. Expansion jusqu\'au Japon et Sri Lanka',r:'Inde',c:'#1D9E75',s:false},
+  {d:'~551 BCE',n:'Confucianisme',t:'Confucius — éthique sociale, piété filiale, ren (humanité). Philosophie politique autant que religieuse',r:'Chine',c:'#378ADD',s:false},
+  {d:'~500 BCE',n:'Orphisme',t:'Âme divine emprisonnée dans le corps-tombeau — purification par vie successive. Influence probable sur Platon et... christianisme',r:'Grèce',c:'#7F77DD',s:true},
+  {d:'~400 BCE',n:'Taoïsme',t:'Lao Tseu — le Tao qui ne peut être nommé. Wu wei (non-agir), harmonie naturelle, anti-institution',r:'Chine',c:'#378ADD',s:false},
+  {d:'~300 BCE',n:'Shintoïsme',t:'Kami dans chaque élément naturel — pureté rituelle, ancêtres divins. Deviendra identité nationale japonaise',r:'Japon',c:'#378ADD',s:false},
+],
+'Ère Commune':[
+  {d:'~30 CE',n:'Christianisme',t:'Jésus — mort et résurrection, salut par grâce, Trinité. Se divise aujourd\'hui en 45 000+ dénominations',r:'Méditerranée',c:'#7F77DD',s:false},
+  {d:'~50 CE',n:'Gnosticisme',t:'Gnose secrète — le monde matériel est une erreur d\'un dieu inférieur (Démiurge). Nag Hammadi, Évangile de Thomas',r:'Méditerranée',c:'#7F77DD',s:false},
+  {d:'~100 CE',n:'Mithrisme',t:'Dieu solaire — naissance 25 déc., repas sacré, baptême, 12 disciples. Concurrent direct du christianisme. Parallèles controversés',r:'Rome',c:'#7F77DD',s:true},
+  {d:'~216 CE',n:'Manichéisme',t:'Mani — lumière vs ténèbres, synthèse zoroastrisme/bouddhisme/christianisme. S\'étend de Rome à la Chine',r:'Perse',c:'#D85A30',s:false},
+  {d:'~400 CE',n:'Hindouisme classique',t:'Trimurti (Brahma/Vishnu/Shiva), Bhagavad-Gita, bhakti (dévotion). Intègre et absorbe le bouddhisme en Inde',r:'Inde',c:'#1D9E75',s:false},
+  {d:'~610 CE',n:'Islam',t:'Mohammed — révélation coranique, 5 piliers, soumission à Allah. Religion à la croissance la plus rapide actuellement',r:'Arabie',c:'#D85A30',s:false},
+],
+'Médiéval':[
+  {d:'~750 CE',n:'Soufisme',t:'Mysticisme islamique — amour divin (fana), annihilation du moi en Dieu. Rumi, Al-Hallaj «Je suis la Vérité»',r:'Islam',c:'#D85A30',s:false},
+  {d:'~800 CE',n:'Vajrayana tibétain',t:'Bouddhisme tantrique — mandalas, mantras, réincarnation des lamas, Dalai Lama. Synthèse bouddhisme/chamanisme bön',r:'Tibet',c:'#1D9E75',s:false},
+  {d:'~1000 CE',n:'Catharisme',t:'Dualisme radical — matière mauvaise, esprit seul bon. «Perfecti» végétariens. Exterminé par croisade albigeoise',r:'Europe',c:'#7F77DD',s:false},
+  {d:'~1100 CE',n:'Kabbale',t:'Mysticisme juif — Séfirot, Ein Sof (Infini), Zohar. Influence massive sur ésotérisme occidental et pop culture',r:'Europe',c:'#D85A30',s:false},
+  {d:'~1469 CE',n:'Sikhisme',t:'Guru Nanak — monothéisme inclusif, égalité des castes et des sexes, service (seva). 25 millions de fidèles',r:'Inde',c:'#1D9E75',s:false},
+  {d:'~1517 CE',n:'Protestantisme',t:'Luther — sola scriptura, sola fide. Fragmentation radicale : luthériens, calvinistes, anglicans, anabaptistes...',r:'Europe',c:'#7F77DD',s:false},
+],
+'Contemporain':[
+  {d:'1820',n:'Mormonisme',t:'Joseph Smith — révélation américaine, Livre de Mormon, prophète vivant, Dieu matériel. 17 millions de membres',r:'Amériques',c:'#7F77DD',s:false},
+  {d:'1844',n:'Bahá\'í',t:'Bahá\'u\'lláh — toutes les religions révèlent le même Dieu progressivement. Unité de l\'humanité, égalité des sexes',r:'Perse',c:'#D85A30',s:false},
+  {d:'1875',n:'Théosophie',t:'Blavatsky — synthèse ésotérique orient/occident, races-racines, maîtres tibétains. Matrice de l\'occultisme moderne',r:'Occident',c:'#7F77DD',s:false},
+  {d:'1954',n:'Wicca · Néopaganisme',t:'Gerald Gardner — retour au polythéisme naturel, cycles lunaires, magie rituelle, déesse et dieu cornu',r:'Occident',c:'#1D9E75',s:false},
+  {d:'1954',n:'Scientologie',t:'L. Ron Hubbard — thetans, dianétique, niveaux OT. Statut de «religion» légalement contesté dans plusieurs pays',r:'Occident',c:'#7F77DD',s:true},
+  {d:'1970+',n:'New Age',t:'Syncrétisme sans institution — channeling, cristaux, éveils, extraterrestres, consciences multidimensionnelles',r:'Global',c:'#888780',s:true},
+  {d:'Actuel',n:'Spiritualités personnelles',t:'"Spiritual but not religious" — ~26% des Occidentaux. Religion sans clergé, sans dogme, sans appartenance',r:'Global',c:'#888780',s:false},
+  {d:'Actuel',n:'Athéisme · Humanisme laïque',t:'Sens sans transcendance — éthique, science, communauté. En forte croissance en Europe, Japon, Chine urbaine',r:'Global',c:'#888780',s:false},
+]};
+
+const eras=Object.keys(D);
+let cur=eras[0];
+
+function render(){
+  document.getElementById('era-tabs').innerHTML=eras.map(e=>
+    `<button class="era-btn${e===cur?' active':''}" onclick="setCur('${e}')">${e}</button>`
+  ).join('');
+  const items=D[cur];
+  document.getElementById('meta').textContent=`${items.length} tradition${items.length>1?'s':''} — cliquer pour approfondir`;
+  document.getElementById('rel-content').innerHTML=items.map(r=>`
+    <li class="rel-item" onclick="sendPrompt('VERITAS — approfondis ${r.n} : origine, philosophie centrale, conséquences historiques, ce qui est établi vs ce qui reste ouvert')">
+      <span class="rel-dot" style="background:${r.c}"></span>
+      <span class="rel-date">${r.d}</span>
+      <div class="rel-body">
+        <div class="rel-name">${r.n}${r.s?'<span class="badge">⚑ débattu</span>':''}</div>
+        <div class="rel-desc">${r.t}</div>
+        <div class="rel-reg" style="color:${r.c}">${r.r}</div>
+      </div>
+    </li>`).join('');
+}
+function setCur(e){cur=e;render();}
+render();
+</script>

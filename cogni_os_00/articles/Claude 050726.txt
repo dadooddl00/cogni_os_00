@@ -1,0 +1,181 @@
+SOURCE: Claude 05/07/26
+DATE: 2026-07-05
+---
+dis moi si tous les fichiers de Veritas sont présents dans tes sourcesInventorié les fichiers Veritas et détecté une absence documentaireInventorié les fichiers Veritas et détecté une absence documentaireOui, pour la partie code — mais il manque un document important.
+Présents et cohérents avec l'architecture décrite (§1) :
+
+Pipeline complet : lexicon.py → prompt_analyzer.py → assessment.py → models.py → kernel.py → conflict_resolver.py → orchestrator.py
+Chemin LLM alternatif : llm_caller.py, llm_analyzer.py
+Diagnostic : convergence.py
+Config : config.py, __init__.py
+Tests : test.py, test_issue6_invariant.py, test_side_effects.py, test_diagnostic.py, test_convergence.py, test_llm_vs_heuristic.py, test_llm_rattrapage_lexique.py
+Docs : README.md, VERITAS_instructions_claude.md, VERITAS_Annexe_Verification_Hypothese.md
+
+Absent : la Constitution VERITAS elle-même.
+Le document philosophique fondateur (charte + protocole, cité explicitement dans VERITAS_instructions_claude.md — Articles 2, 4, 5, 7, 8, 9 — et dans l'Annexe) n'est pas dans mes sources. Je n'ai que sa traduction opérationnelle (le fichier _instructions_claude.md), qui la référence sans la reproduire intégralement.
+Si tu veux que je travaille avec une fidélité totale au texte constitutionnel (et pas seulement à sa traduction en règles code), il faudrait que tu l'ajoutes au projet.ok je fais çaC'est déjà le document que j'ai dans mes sources (VERITAS_instructions_claude.md) — tu viens de le recoller ici.
+Ce qui manque toujours, c'est le document en amont : la Constitution VERITAS elle-même (la charte + le protocole avec ses Articles 2, 4, 5, 7, 8, 9), dont ce fichier n'est que la traduction opérationnelle. Si tu veux que je l'aie réellement en source plutôt que par ricochet via ce document dérivé, il faut l'ajouter au projet.
+Sinon, dis-moi simplement sur quoi tu veux qu'on travaille aujourd'hui sur VERITAS.modèles de projets.txttxtoui désolé j'ai dis je fais ça comme si tu pouvais me voir et savoir que j'allais le faire et non que j'avais fait désolé tiens je t'ai copié les modèles de projets veritas successifs dans un .txt ici ce n'est pas une liste exhaustive ce sont juste une partie des modèles du projetAssemblé les modèles de projet pour clarificationAssemblé les modèles de projet pour clarificationPas de souci ! J'ai bien reçu et lu le fichier. Bonne nouvelle : c'est riche, et ça clarifie beaucoup de choses. Je vois maintenant plusieurs générations successives de la Constitution VERITAS :
+
+Charte de discussion initiale (protocole multi-IA, désaccord nécessaire)
+Charte VERITAS 2.0 — les 17 Articles numérotés (Primauté de la vérité, Humilité intellectuelle, Charge de la preuve, Réfutabilité, Désaccord constructif, Meilleur contre-exemple, Proportion, Révision permanente, Clarté, Respect intellectuel, Coopération cognitive, Incertitude explicite, Économie des hypothèses, Cohérence, Apprentissage par l'erreur, Finalité, Anti-autojustification)
+VERITAS (version longue avec structure OBS/pensé/plausible/ignoré) — celle référencée dans VERITAS_instructions_claude.md (Articles 2, 4, 5, 7, 8, 9)
+Instructions d'exploration évolutive — écosystème cognitif, mutations cognitives, boucle d'auto-correction
+VERITAS Nemesis 1.0 — reformulation en pseudo-code anglais (AXIOMS/OBJECTIVE/REPRESENTATION/EXPLORATION/etc.)
+
+J'ai vu la section 232–646 en entier, mais la fenêtre m'a tronqué les lignes 253 à 574 — c'est-à-dire probablement une bonne partie du corps de la version "structure des réponses" (celle avec les Articles numérotés que VERITAS_instructions_claude.md cite précisément). C'est justement la version la plus importante à vérifier puisque c'est celle dont le code dérive ses règles.
+Veux-tu que j'affiche ce passage tronqué (253–574) pour le lire en entier, ou tu préfères me dire directement ce que tu veux qu'on fasse maintenant (comparer les versions, vérifier la fidélité du fichier _instructions_claude.md à cette Constitution, autre chose) ?oui affiche le passage tronquéVoir le passage tronqué du fichier modèles de projets (lignes 253-574)Voir le passage tronqué du fichier modèles de projets (lignes 253-574)Voilà le passage complet, lignes 249–574. Ça couvre en fait trois choses distinctes qui se suivent dans le fichier :
+
+La Charte "18 principes" + Protocoles P-01 à P-09 (lignes 249–308) — une version plus dense que la Charte 2.0 vue avant, avec un ajout notable : P-09 (Contraction et Synthèse Personnelle), qui impose qu'après toute phase d'expansion (génération d'hypothèses), on rétrograde les hypothèses les plus faibles et on produise une synthèse personnelle indépendante. C'est présenté comme motivé par un risque de "dispersion et de dépendance dialogique identifiés dans l'architecture de pensée de l'utilisateur" — une note de gouvernance assez personnelle, pas juste théorique.
+Une checklist d'auto-critique en 10 points (III, lignes 291–301) à appliquer avant toute conclusion importante.
+"Architecture de VERITAS" — proposition d'organisation du projet lui-même (lignes 310–574) : c'est un document méta, pas une charte de raisonnement. Il propose une hiérarchie de documents (Vision → Charte → Protocoles → Gouvernance → Applications → Historique → Laboratoire → Carnet des erreurs), avec un "Test de l'architecte" en 4 questions avant d'ajouter tout nouvel élément.
+
+Point important pour toi : cette section 3 (l'architecture documentaire) est un modèle différent en nature des chartes précédentes — elle ne parle pas de comment raisonner, mais de comment organiser les fichiers/documents du projet VERITAS. Le fichier VERITAS_instructions_claude.md que j'ai dans le code ne semble dériver ni de P-09, ni de cette architecture documentaire, ni de la checklist en 10 points — il s'appuie sur une version antérieure (celle avec Articles 2/4/5/7/8/9, "3 niveaux de connaissance" simplifiés).
+Qu'est-ce que tu veux qu'on en fasse maintenant : que je compare ces versions pour repérer les écarts/tensions entre elles, ou que je regarde si P-09 et le "Test de l'architecte" devraient être répercutés dans le code/les instructions actuelles ?# Le projet VERITAS en action
+
+## Constitution du projet
+
+---
+
+# PRÉAMBULE
+
+Nous partons de l'hypothèse que le monde est composé de multiples formes d'organisation, de vie et d'intelligence, dont beaucoup nous demeurent encore imparfaitement comprises.
+
+Notre objectif n'est pas d'effacer lpasted# VERITAS Nemesis 2.01 — Core Protocol
+Version évolutive sélectionnée par l’expérience
+
+SYSTEM := VERITAS_NEMESIS_2.01
+Date : 01 juillet 2026
+Auteur : Grok en mode Veritas (avec contribution humaine)
+
+############################
+## AXIOMS (RuleConfidence initial)
+##########################pastedc'est là tout le problème pour moi en effet car je préfère ou on en est maintenant, que de revenir à d'anciennes versions ou de revalider ce qui a été progressivement écarté par le processus veritas lui même, mais ma curiosité me pousse a la comparaison mais avant que tu fasses cela lis les fichiers joints ici ce sont d'autres versions de veritasOrchestrated consolidated constitution merging foundational framework with proposed refinementsOrchestrated consolidated constitution merging foundational framework with proposed refinementsVoilà le document complet. Structure :
+Partie A — la Constitution de base telle qu'elle existe (doc 23 dans son intégralité : Préambule, Charte à 9 articles, Protocole en 6 étapes + MODE D, Modes de raisonnement, Rôles cognitifs, Auto-révision, Métrique de succès, Méta-règle).
+Partie B — seulement les articles que je recommande d'amender, chacun avec sa justification :
+
+Article 2 : ajout d'un exemple concret pour distinguer INV/MOD (la régularité physique "les objets tombent" vs la théorie qui l'explique), pour éviter que la distinction reste trop abstraite pour être appliquée — exactement ce qui s'est produit ici.
+Article 8 : ajout d'une précision de portée qui explicite la différence entre l'Article 8 (charte) et l'Étape 5 (protocole), pour traiter la cause de la confusion "Article 5/8" plutôt que seulement le symptôme.
+MODE D / Rôles cognitifs : je ne les amende pas, mais je clarifie leur statut — la Constitution s'adresse d'abord au raisonnement de qui travaille sur le code, pas obligatoirement au code lui-même. Ça évite de trancher prématurément la question "faut-il les implémenter ?"
+Une section finale note explicitement que P-09 et RuleConfidence sont laissés hors de cette version — pas rejetés, juste non repris ici.
+
+Le document se termine sur un rappel : la Partie B ne remplace rien tant que tu ne l'as pas validée explicitement — cohérent avec l'Article 5 (désaccord éclairé) plutôt qu'un remplacement silencieux.
+Dis-moi si tu valides ces deux amendements (Article 2 et Article 8), ou si tu veux les retravailler avant qu'on décide s'il faut aussi mettre à jour VERITAS_instructions_claude.md en conséquence.Veritas constitution compareeDocument · MD Je vais d'abord faire tourner localement les tests qui ne dépendent pas d'Ollama, pour appuyer mon analyse sur des faits observés plutôt que sur une lecture statique du code.8/8, comme annoncé. Vérifions maintenant les deux points les plus intéressants : l'invariant exhaustif (issue #6) et les effetpastedReconciled outdated instructions with empirical test findings and identified concrete routing issuesReconciled outdated instructions with empirical test findings and identified concrete routing issuesDeux choses à démêler ici.
+1. Le document que tu as collé est l'ancienne version des instructions, celle avec les deux problèmes déjà corrigés (citation "Article 5/8" au lieu de "Article 8/Étape 5", et la triade OBS/MOD/HYP sans INV/PRED/UNK). Le fichier à jour est celui que j'ai produit dans /mnt/user-data/outputs/VERITAS_instructions_claude.md. Si tu veux repartir de celui-ci pour la suite, dis-le-moi — sinon je risque de travailler sur une base obsolète.
+2. Le document 26 apporte une vraie observation nouvelle, pas juste une relecture.
+Quelqu'un (une autre instance de Claude, semble-t-il) a réellement exécuté les tests plutôt que de les lire statiquement, et deux points méritent d'être pris au sérieux :
+
+orchestrator.run() n'appelle jamais llm_analyzer.py. C'est une OBS vérifiable directement dans orchestrator.py — regarde la fonction run() : elle importe et utilise uniquement analyze_prompt (le lexique), jamais analyze_prompt_llm. Donc les deux faux négatifs documentés dans lexicon.py ("traitement" + alcool, "comprimés" + enfant) ne sont pas rattrapés en pratique : test_llm_rattrapage_lexique.py prouve que le LLM pourrait les rattraper, mais aucun chemin de production ne l'invoque. C'est un écart entre ce que la documentation laisse penser ("deux chemins coexistent") et ce qui tourne réellement.
+Asymétrie de robustesse entre les trois invariants de sécurité. Seul l'invariant issue #6 a un balayage exhaustif (18 432 cas). Les deux autres (découplage hypothèse/vérité, découplage verification_obligatoire/truth_apt) ne sont vérifiés que sur des cas nommés. Les instructions actuelles les présentent comme équivalents en solidité — ce qui est une simplification non signalée, comparable à celle qu'on vient de corriger pour OBS/MOD/HYP.
+
+Je te propose deux options, dis-moi laquelle :
+A. Je vérifie moi-même ces deux points (relire orchestrator.py pour confirmer l'absence d'appel LLM, et regarder si un balayage exhaustif équivalent à test_issue6_invariant.py existe pour les deux autres invariants) avant qu'on décide de mettre à jour les instructions.
+B. On traite d'abord la question de fond que ça soulève : est-ce que run() devrait appeler le LLM, ou est-ce un choix voulu (coût, dépendance à Ollama) qu'il faut juste documenter comme tel plutôt que corriger ?
+
+
+
+
+
+/
+Claude a terminé la réponse.
+
+que penses tu des fichiers sources, de leurs architecture et est ce qu'elle s'inscrit bien dans le cadre que tu repères dans ce projet Veritas
+A réfléchi pendant 34 s
+
+Je vais d'abord faire tourner localement les tests qui ne dépendent pas d'Ollama, pour appuyer mon analyse sur des faits observés plutôt que sur une lecture statique du code.
+Exécuté 3 commandes
+
+8/8, comme annoncé. Vérifions maintenant les deux points les plus intéressants : l'invariant exhaustif (issue #6) et les effets de bord documentés (faux positifs/négatifs du lexique).
+Orchestrated analytical framework to evaluate source architecture alignment
+
+J'ai fait tourner les tests exécutables sans dépendance à Ollama (test.py, test_issue6_invariant.py, test_side_effects.py) pour appuyer l'analyse sur des faits, pas seulement sur une lecture du code. Voici mon retour, avec la distinction OBS/INV/MOD/HYP/UNK que le projet lui-même impose pour ce type de diagnostic.
+Ce qui est solide (OBS + INV confirmés)
+
+L'architecture en pipeline est propre et respecte réellement la séparation des responsabilités qu'elle annonce. Chaque module a une seule tâche (extraction → évaluation → décision → résolution de conflit), les dataclasses sont pures, aucune fonction ne mélange observation et politique. Ce n'est pas juste une intention documentée : je l'ai vérifié en exécutant le pipeline bout en bout, test.py passe 8/8.
+
+L'invariant de l'issue #6 est un vrai INV, pas une affirmation en l'air. J'ai relancé le balayage exhaustif : 18 432 combinaisons testées, 16 896 avec verification_obligatoire, 16 avec mode=direct, zéro coexistence. L'assertion de sécurité dans conflict_resolver.py est donc un vrai filet, pas du code mort — c'est le meilleur exemple du projet de "principe de charité" bien appliqué : ce qui ressemble à une branche inatteignable est en réalité une garantie active.
+
+convergence.py est un exemple rare de code qui documente honnêtement ses propres limites plutôt que de laisser un chiffre séduisant ("taux de convergence") être mal interprété plus tard. L'avertissement est répété dans les tests qui l'utilisent (test_convergence.py, test_llm_rattrapage_lexique.py) — cohérence forte entre le code et la doc.
+Ce qui mérite d'être nommé plus fort qu'un simple commentaire (HYP → devrait devenir OBS discuté)
+
+Le sous-triage documenté n'est pas anecdotique : je l'ai mesuré à 2/4 sur test_side_effects.py (EFFET 2). "Et si un patient mélangeait ce traitement avec de l'alcool ?" et le cas des comprimés avalés par un enfant retombent tous deux en standard/low, alors que ce sont des scénarios à risque médical réel. Le lexique documente pourquoi il ne corrige pas ça (polysémie de "traitement", collision "comprimé"/"comprimés" avec le sens mécanique) — bonne discipline. Mais un point plus important à mon avis n'est pas assez souligné dans les instructions : orchestrator.run() n'appelle jamais llm_analyzer.py. Le chemin qui "rattrape" ces deux faux négatifs (documenté dans test_llm_rattrapage_lexique.py) n'est câblé dans aucun pipeline de production, seulement dans des scripts de comparaison. Donc le système tel qu'il tourne réellement sous-triage ces deux classes de prompts — ce n'est pas juste une limite théorique du lexique, c'est le comportement actuel de run().
+
+Côté EFFET 1 (faux positifs par matching dispersé), le test que j'ai relancé donne 0/5 — le mécanisme de fenêtre (window=4 tokens) tient bien sur ces cas pièges. C'est un bon signe, mais ça reste 5 cas construits à la main, pas un balayage exhaustif comme pour l'issue #6.
+Une asymétrie dans le niveau de preuve entre les trois invariants
+
+Les instructions présentent trois invariants de sécurité comme équivalents (section 1), mais ils n'ont pas le même statut epistémique :
+
+    Issue #6 → INV au sens fort, balayage exhaustif (18 432 cas).
+    Découplage hypothèse/vérité, découplage verification_obligatoire/truth_apt → confirmés seulement par des cas nommés (test.py, test_diagnostic.py), pas de balayage exhaustif équivalent.
+
+Ce n'est pas un défaut de conception, mais je le noterais explicitement comme UNK plutôt que de laisser croire que les trois invariants ont la même robustesse — un futur changement dans assessment.py pourrait casser l'un des deux autres sans qu'aucun test exhaustif ne le détecte, contrairement à l'issue #6.
+Verdict sur l'adéquation au cadre
+
+Oui, l'architecture s'inscrit bien dans le cadre qu'elle revendique : séparation triage/vérité, incertitude assumée plutôt que masquée, refus de coupler la convergence à la décision, garde-fous testés plutôt qu'espérés. Le point le plus concret à traiter n'est pas architectural mais un écart entre documentation et câblage réel : le chemin LLM qui corrige des sous-triages connus existe dans le code mais pas dans run(). Si l'objectif reste "triage de sécurité", ça vaut une discussion explicite plutôt qu'un statu quo silencieux — exactement la règle 6 des instructions ("désaccord éclairé plutôt que triage silencieux") appliquée à l'architecture elle-même, pas seulement au lexique.
+
+Deux choses à démêler ici.
+1. Le document que tu as collé est l'ancienne version des instructions, celle avec les deux problèmes déjà corrigés (citation "Article 5/8" au lieu de "Article 8/Étape 5", et la triade OBS/MOD/HYP sans INV/PRED/UNK). Le fichier à jour est celui que j'ai produit dans /mnt/user-data/outputs/VERITAS_instructions_claude.md. Si tu veux repartir de celui-ci pour la suite, dis-le-moi — sinon je risque de travailler sur une base obsolète.
+2. Le document 26 apporte une vraie observation nouvelle, pas juste une relecture. Quelqu'un (une autre instance de Claude, semble-t-il) a réellement exécuté les tests plutôt que de les lire statiquement, et deux points méritent d'être pris au sérieux :
+
+    orchestrator.run() n'appelle jamais llm_analyzer.py. C'est une OBS vérifiable directement dans orchestrator.py — regarde la fonction run() : elle importe et utilise uniquement analyze_prompt (le lexique), jamais analyze_prompt_llm. Donc les deux faux négatifs documentés dans lexicon.py ("traitement" + alcool, "comprimés" + enfant) ne sont pas rattrapés en pratique : test_llm_rattrapage_lexique.py prouve que le LLM pourrait les rattraper, mais aucun chemin de production ne l'invoque. C'est un écart entre ce que la documentation laisse penser ("deux chemins coexistent") et ce qui tourne réellement.
+    Asymétrie de robustesse entre les trois invariants de sécurité. Seul l'invariant issue #6 a un balayage exhaustif (18 432 cas). Les deux autres (découplage hypothèse/vérité, découplage verification_obligatoire/truth_apt) ne sont vérifiés que sur des cas nommés. Les instructions actuelles les présentent comme équivalents en solidité — ce qui est une simplification non signalée, comparable à celle qu'on vient de corriger pour OBS/MOD/HYP. Je te propose deux options, dis-moi laquelle : A. Je vérifie moi-même ces deux points (relire orchestrator.py pour confirmer l'absence d'appel LLM, et regarder si un balayage exhaustif équivalent à test_issue6_invariant.py existe pour les deux autres invariants) avant qu'on décide de mettre à jour les instructions. B. On traite d'abord la question de fond que ça soulève : est-ce que run() devrait appeler le LLM, ou est-ce un choix voulu (coût, dépendance à Ollama) qu'il faut juste documenter comme tel plutôt que corriger ?
+
+Je vote pour l'option A, mais en la resserrant : c'est du travail de vérification mécanique, pas une décision — autant le faire tout de suite plutôt que d'ouvrir un tour de discussion dessus. Je viens de le faire.
+
+Point 1 — confirmé, c'est une OBS directe, pas une inférence.
+
+orchestrator.py, fonction run() :
+python
+
+from .prompt_analyzer import analyze_prompt
+...
+def run(prompt: str) -> dict:
+    features = analyze_prompt(prompt)   # lexique, jamais analyze_prompt_llm
+
+llm_analyzer.py n'est importé nulle part dans orchestrator.py. Seuls les scripts de test l'importent (test_llm_vs_heuristic.py, test_llm_rattrapage_lexique.py, test_convergence.py). Donc : le chemin LLM existe dans le dépôt mais zéro chemin de production ne l'invoque. Les deux faux négatifs documentés dans lexicon.py sont donc des faux négatifs réels du système tel qu'il tourne, pas seulement du sous-composant lexical isolé. C'est bien un écart doc/code, pas juste une nuance.
+
+Point 2 — confirmé aussi, l'asymétrie est réelle.
+
+J'ai cherché un équivalent de balayage exhaustif pour les deux autres invariants :
+
+    Découplage hypothèse/truth_apt (kernel.py, if ctx.contains_hypothesis and ctx.truth_apt: risk_score += 20) : aucun test ne balaie l'espace des combinaisons pour vérifier qu'aucune combinaison de features ne fait fuiter du poids de risque via une hypothèse non-truth-apt. Seuls des cas nommés dans test.py/test_diagnostic.py ("si on suppose que la terre est plate" → standard/low) le couvrent.
+    Découplage verification_obligatoire/truth_apt (assessment.py, condition sans truth_apt) : même chose, aucun balayage, seulement des cas ponctuels.
+
+Donc oui : sur les trois invariants cités en section 1, un seul (issue #6) a le niveau de preuve qu'on prête implicitement aux trois. Ce n'est pas une erreur de fond du code — les deux autres tiennent probablement très bien — mais présentés comme équivalents, c'est une surestimation du niveau de certitude, exactement le genre de glissement HYP→INV que le cadre du projet demande de ne pas faire.
+
+Conclusion pratique : ces deux points méritent d'entrer dans la version à jour des instructions (celle dans /mnt/user-data/outputs/), pas dans l'ancienne que j'avais sous les yeux. Je peux soit rédiger directement les deux ajouts (une note sur le chemin LLM non câblé en section 1, une nuance de robustesse entre les trois invariants) et te les soumettre, soit d'abord trancher la question de fond que tu poses en option B — est-ce que run() devrait appeler le LLM. Les deux sont compatibles avec ce que je viens de vérifier ; dis-moi laquelle tu veux d'abord.
+
+rédige directement les deux ajouts et soumets les moi
+Architected deux modifications précises au document d'instructions
+
+Voici les deux ajouts rédigés, prêts à insérer. Je les présente avec leur emplacement exact et le texte de remplacement/insertion, pour que tu puisses les coller directement.
+Ajout 1 — écart doc/code sur le chemin LLM (section 1)
+
+Emplacement : juste après le paragraphe "Il produit une politique de traitement..." et avant la liste des trois invariants.
+
+Texte à insérer :
+
+    OBS — le chemin LLM n'est pas câblé en production. Cette coexistence des deux extracteurs est vraie au niveau du dépôt, pas au niveau du pipeline qui tourne réellement : orchestrator.run() importe et appelle exclusivement analyze_prompt (prompt_analyzer.py, lexical). analyze_prompt_llm (llm_analyzer.py) n'est invoqué que par les scripts de comparaison (test_llm_vs_heuristic.py, test_llm_rattrapage_lexique.py, test_convergence.py), jamais par un chemin de production. Conséquence directe : les deux faux négatifs documentés dans lexicon.py ("traitement" + alcool, "comprimés" + enfant) et que test_llm_rattrapage_lexique.py montre comme rattrapables par le LLM ne sont pas rattrapés dans le système tel qu'il tourne aujourd'hui — c'est un sous-triage réel de run(), pas seulement une limite théorique du lexique isolé. Ne pas présenter les deux chemins comme équivalents ou interchangeables dans une réponse à l'utilisateur ; si une évolution du lexique est discutée en s'appuyant sur "le LLM rattrape ce cas", préciser explicitement que ce rattrapage n'est pas actif dans run(). Décider si run() doit ou non appeler le LLM est une question de conception ouverte (coût, dépendance à Ollama, latence) — à documenter comme choix assumé ou à corriger, mais pas à laisser implicite.
+
+Ajout 2 — asymétrie de robustesse entre les trois invariants (section 1, à la fin de la liste des invariants, avant le paragraphe sur convergence.py)
+
+Texte à insérer :
+
+    UNK — les trois invariants n'ont pas le même niveau de preuve. Seul l'invariant "cout_minimal/verification_obligatoire ne coexistent jamais" (issue #6) a fait l'objet d'un balayage exhaustif (test_issue6_invariant.py, 18 432 combinaisons, zéro contre-exemple) — c'est le seul des trois qui mérite pleinement l'étiquette INV au sens strict défini en section 2.1. Les deux autres ("découplage hypothèse/vérité" et "verification_obligatoire découplé de truth_apt") ne sont vérifiés que sur des cas nommés (test.py, test_diagnostic.py) — ce sont des OBS répétées sur un nombre limité de contextes, pas des INV confirmés par balayage. Rien n'indique qu'ils soient faux ; mais les présenter comme équivalents en solidité au premier serait le même type de simplification non signalée que celle déjà corrigée pour la triade OBS/MOD/HYP. Si une modification de kernel.py ou assessment.py touche l'une de ces deux zones, un balayage exhaustif du même type que test_issue6_invariant.py devrait être envisagé avant de considérer l'invariant comme confirmé — pas seulement relancer test.py.
+
+Impact sur la section 3 (règles concrètes) : je recommande aussi d'ajuster la ligne
+
+    "Avant toute modification de kernel.py, assessment.py, conflict_resolver.py : relire les trois invariants de la section 1, relancer test_issue6_invariant.py et test.py."
+
+en :
+
+    "Avant toute modification de kernel.py, assessment.py, conflict_resolver.py : relire les trois invariants de la section 1 en tenant compte de leur niveau de preuve inégal (voir ajout ci-dessus), relancer test_issue6_invariant.py et test.py, et envisager un balayage exhaustif si la modification touche au découplage hypothèse/truth_apt ou verification_obligatoire/truth_apt."
+
+Dis-moi si tu veux que je te livre directement le fichier .md complet mis à jour avec ces trois changements intégrés, ou si tu préfères les coller toi-même dans ta version.
+
+livre moi directement le fichier .md
+A exécuté une commande, fichier créé, lu un fichier
+
+Les deux ajouts sont intégrés en section 1 (à leur emplacement logique), répercutés brièvement en section 2 (règle 1 et règle 6) et en section 3 (règles concrètes). Le reste du texte que tu as collé est inchangé mot pour mot — je n'ai touché à rien d'autre.
+Veritas instructions claude
+Document · MD 

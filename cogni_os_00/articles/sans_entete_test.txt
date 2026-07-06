@@ -1,0 +1,4 @@
+SOURCE: Test sans en-tête
+DATE: 2026-07-04
+---
+Ceci est un article sans en-tete pour tester la robustesse du parseur.

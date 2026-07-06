@@ -1,0 +1,1682 @@
+SOURCE: La fabrique de l'ignorance (notes)
+DATE: 2026-07-03
+---
+Comment, des ravages du tabac au déni du changement climatique, on instrumentalise la science pour démentir... la science. Une vertigineuse investigation dans les trous noirs de la recherche et de l'information.
+
+Pourquoi a-t-il fallu des décennies pour admettre officiellement que le tabac était dangereux pour la santé ? Comment expliquer qu'une part importante de la population croie toujours que les activités humaines sont sans conséquence sur le changement climatique ? Les pesticides néonicotinoïdes sont-ils vraiment responsables de la surmortalité des abeilles ? Pourquoi la reconnaissance du bisphénol A comme perturbateur endocrinien n'a-t-elle motivé que de timides interdictions ? Au travers de ces "cas d'école" qui, des laboratoires aux réseaux sociaux, résultent tous de batailles planifiées à coups de millions de dollars et d’euros, cette enquête à cheval entre l'Europe et les États-Unis dévoile les contours d'une offensive méconnue, pourtant lancée dès les années 1950, quand la recherche révèle que le tabac constitue un facteur de cancer et d'accidents cardiovasculaires. Pour contrer une vérité dérangeante, car susceptible d'entraîner une réglementation accrue au prix de lourdes pertes financières, l'industrie imagine alors en secret une forme particulière de désinformation, qui se généralise aujourd'hui : en finançant abondamment des études scientifiques concurrentes, susciter un épais nuage de doute qui alimente les controverses et égare les opinions publiques.
+
+Agnotologie 
+
+Cette instrumentalisation de la science à des fins mensongères a généré une nouvelle discipline de la recherche : l'agnotologie, littéralement, science de la "production d'ignorance". Outre quelques-uns de ses représentants reconnus, dont l'historienne américaine des sciences Naomi Oreskes, cette investigation donne la parole à des acteurs de premier plan du combat entre "bonne" et "mauvaise" science, dont les passionnants "découvreurs" des méfaits du bisphénol A. Elle expose ainsi les mécanismes cachés qui contribuent à retarder, parfois de plusieurs décennies, des décisions vitales, comme le trucage des protocoles, voire la fabrication ad hoc de rats transgéniques pour garantir les résultats souhaités. Elle explique enfin, au plus près de la recherche, pourquoi nos sociétés dites "de l'information" s'accommodent si bien de l'inertie collective qui, dans le doute, favorise le business as usual et la consommation sans frein.
+
+La fabrique de l'ignorance
+Reportage de Franck Cuvelier et Pascal Vasselin (France, 2020, 1h37mn)
+Documentaire disponible en rediffusion jusqu'au 30/09/2026
+
+0:00:00 Introduction
+0:02:44 L'affaire des abeilles mortes
+0:10:18 L'industrie du tabac face au cancer
+0:22:50 L'addiction à la nicotine
+0:30:05 L'agnotologie : l'étude de l'ignorance 
+0:35:39 Le tabac contre l'épidémiologie
+0:42:49 Le plastique contre la toxicologie
+0:58:03 L'appel de Heidelberg
+1:06:50 Junk Science et réseaux sociaux
+1:14:04 Les Think Tanks climatosceptiques
+1:21:20 Biais cognitifs et théories du complot
+1:29:20 La science et l'argent
+1:34:11 Conclusion
+
+#science #documentaire 
+
+Chaque jour, [musique] plus de besoins,
+0:35
+plus de technologie sous la main, [musique] plus de confort,
+0:40
+plus de produits en rayon et chaque jour de nouvelles questions.
+0:48
+Qu'y a-t-il dans nos champs, dans nos assiettes,
+0:53
+dans nos médicaments [musique] ? Avec l'air industrielle, le monde est-il
+0:59
+[musique] devenu toxique ?
+1:04
+L'inquiétude grandit.
+1:09
+Des citoyens [musique] accusent l'industrie de nous cacher la vérité. L'industrie s'en défend. Comment savoir
+1:15
+? Alors, nous interrogeons la science.
+1:23
+Nous demandons aux chercheurs d'être les juges de ces nouvelles batailles. [musique] Nous exigeons qu'ils descendent dans
+1:30
+l'arène. La science devenue arbitre, voici ce qui
+1:35
+fait d'elle une cible, une activité à influencer, à corrompre ou à miner.
+1:43
+On vit dans un monde où beaucoup de gens ont un intérêt à lutter contre l'effet scientifique, voire même à discréditer
+1:49
+l'idée que la science pourrait dire la vérité sur le monde. Ils cherchent volontairement à faire
+1:56
+dérailler la science. Alors, il faut identifier ces attaques, exposer les manœuvres de ceux qui
+2:02
+tenteraient de freiner la connaissance. Dans ce contexte, il est essentiel de
+2:08
+comprendre qui sont ces gens, ce qu'ils font, pourquoi ils le font et comment.
+2:16
+Il nous faut comprendre comment la population se retrouve à participer à la diffusion de cette ignorance délibérée.
+2:23
+C'est pourquoi nous devons explorer cette fabrique de l'ignorance.
+L'affaire des abeilles mortes
+2:49
+Dans le nord de la Grèce, comme dans la plupart des pays développés, une écatombe frappe les colonies d'abeilles.
+2:56
+C'est un fait connu depuis les années 90 et un cas d'école pour entamer l'exploration de cette fabrique de
+3:03
+l'ignorance. Une énigme apparaît. En Grèce comme
+3:10
+ailleurs, les spécialistes des abeilles n'y comprennent rien. Oui, c'était un mystère. Pour quelle
+3:16
+raison soudain y avait-il autant de pertes ? Des tapis d'abeilles retrouvé mortes à l'entrée des ruches.
+3:22
+La plupart des autres. Dans les journaux télévisés, des apiculteurs haux àois font partout le même constat.
+3:27
+Bah ça c'est les abeilles qu'on a prélevé devant les ruches qui sont derrière moi. Le miel zéro, récolte
+3:33
+zéro. C'est désespérant. C'est une catastrophe.
+3:46
+Fanny Agina fait alors bien des allers-retours entre son rucher et son laboratoire
+3:52
+car la suite est une saga qui devrait relever de l'enquête scientifique mais qui tourne au jeu du chat et de la
+3:58
+souris [musique] avec la vérité. Premier temps, on recherche les
+4:04
+suspects. On a cherché ce qui était nouveau dans les pratiques agricoles [musique] et ce
+4:10
+qui avait changé. C'était l'utilisation en forte hausse de pesticides d'une famille particulière qu'on appelle les
+4:17
+néonicotinoïdes. Une nouvelle génération d'insecticides dans les champs.
+4:24
+Le dernier né de l'industrie agrochimique à cette époque.
+4:32
+[musique] [musique]
+4:38
+Dès lors que ces nouveaux produits sont arrivés dans les cultures, les abeilles ont commencé à disparaître en masse.
+4:46
+C'est pour ça que vite, les soupçons se sont tournés de ce côté.
+4:53
+Deuxème temps, la colère monte chez les défenseurs des abeilles tandis que l'industrie défend
+4:59
+les néonicotinoïdes vendus sous le nom de Gaucho ou Cruiser par exemple.
+5:04
+Il n'y a aucun problème de perte de colonie avec le cruiseur.
+5:12
+Face à cette confusion, c'est à la science qu'on demande de trancher parce qu'on n'est pas ni vétérinaire ni
+5:17
+chercheur. Ce qu'on demande justement qu'on trouve la cause. Avec les apiculteurs, nous les
+5:22
+scientifiques, nous devions trouver la solution.
+5:29
+Dans le calme de leur laboratoire, les scientifiques ont normalement pour mission d'expliquer ce que l'on constate
+5:34
+sur le terrain. On leur demande d'éclaircir le mystère
+5:40
+de la mort des abeilles, comme ils ont déjà expliqué tant d'autres phénomènes.
+5:45
+Le rôle de la science, c'est bien de mettre en évidence des mécanismes naturels,
+5:50
+d'aboutir à une explication pour les moindres faits observables.
+5:56
+Habituellement, la science progresse ainsi en élucidant toujours plus de mystères.
+6:02
+Et en principe, nos connaissances sur le monde qui nous entoure s'étendent.
+6:07
+Or, dans cette belle mécanique, il y a des quaqus.
+6:13
+Pour les observateurs de la science, l'affaire de la disparition des abeilles est emblématique.
+6:21
+Dans l'idéal, la science examinerait ses pesticides et identifierait les liens de causalité entre leur utilisation dans
+6:29
+l'agriculture et la mortalité des abeilles.
+6:35
+concernant les abeilles et les pesticides, il aurait fallu être capable d'enquêter, de collecter des données et
+6:41
+d'aller là où les faits nous conduisent. L'idée, c'est qu'une fois réuni les
+6:47
+preuves de ce qui se passe, on doit dire la vérité, toute la vérité et rien que la vérité et adviennent que pourra.
+6:53
+On s'engage en quelque sorte à accepter la vérité de ces conclusions.
+6:59
+[musique] Or, dans le cas des abeilles précisément, l'histoire ne s'est pas passé tout à fait comme ça. [musique]
+7:05
+Dès le début des années 2000, des rapports d'expertise publique ont démontré l'effet toxique des néonicotinoïdes [musique]
+7:11
+à très faible dose sur les abeilles. Depuis, on a fait des analyses par milliers.
+7:18
+On a même collé des émetteurs sur les abeilles pour les suivre à la trace. Les premières études ont été corroborées.
+7:25
+Pourtant, depuis plus de 20 ans, pas de vérité unanimement acceptée. Pas de
+7:31
+consensus sur le lien entre ces pesticides et la disparition des abeilles.
+7:36
+Pourquoi ce piétinement [musique] ?
+7:43
+Il faut être un observateur scrupuleux pour voir le tableau complet. À partir du moment où on a vu ces
+7:49
+troubles des abeilles apparaître, il y a eu peut-être quat à c fois plus de
+7:55
+recherche sur les causes alternatives aux pesticides, les pathogènes naturels, le varoa, nosema, différents virus, mais
+8:01
+aussi sur les mauvaises pratiques apicole, le changement climatique, la perte d'habitat, l'éclairage nocturne,
+8:06
+le frelon asiatique, d'autres espèces invasives, le petit coléoptère de la ruche. Bref, il y a eu toute une variété
+8:12
+de cause alternatives qui a été plus intensément explorée, on va dire, que les pesticides.
+8:18
+Une simple recherche dans une base de données des études scientifiques le montre. Dès lors que les pesticides étaient
+8:25
+suspectés, le nombre des études publiques ou privées qui s'intéressent à d'autres suspects abondit.
+8:32
+Soudain, les problèmes semblent être ailleurs et les fabricants de pesticides sont bien de cet avis.
+8:38
+[musique] Bienen sind mit vielen Herausforderungen konfrontiert. Wenn sie mit Pollen und Nektar beladen in den
+8:44
+Stock zurückkehren, tragen sie häufig.
+8:54
+Ce n'est pas notre faute, c'est la faute des autres. C'est tous les autres mais pas nous. Seulement. Voilà. Le Varoa, ça fait 40 ans qu'il est là. Ça ne fait pas
+9:01
+20 ans. Ces autres facteurs n'ont pas surgi tout d'un coup.
+9:10
+Qu'importe, la recherche scientifique s'emballe pour les pathogènes naturels de l'abeille
+9:16
+et elle s'accompagne d'un vrai feuilleton télévisé à la recherche du tueur d'abeille. Le varoa destructor.
+9:22
+L'ennemi public [musique] numéro 1 de l'abeille. Le voici. Le Varoa, un vampire qui vit au dépend de l'abeille
+9:28
+et de ses larves. Certaines études privilégient la piste de parasite ou de virus. le coupable.
+9:33
+Cette petite mouche microscopique [musique] qui a pondu ses œufs en cause la nausémouse. Un agent
+9:38
+pathogène. C'est la terreur des abeilles français, le prelon asiatique. Le prédateur aime décapiter les abeilles un nouveau
+9:45
+danger. À chaque fois, on croit tenir le coupable idéal dans le et à chaque fois les soupçons qui
+9:51
+entouraient les pesticides s'éloignent. 2010 les autorités vétérinaires sont
+9:56
+désorientées. Il y a pas de conclusion ni dans un sens ni dans l'autre. Peut pas conclure. Je ne peux pas le faire. Et je pense que
+10:03
+personne aujourd'hui ne peut le faire. Plus les études s'accumulent, moins les apiculteurs y voient clair.
+10:11
+Un paradoxe qui commence à s'éclairer si l'on se retourne sur une affaire plus ancienne.
+L'industrie du tabac face au cancer
+10:18
+Lorsqu'on voit toute une floraison de nouvelles études émergées dans un domaine particulier,
+10:24
+cela donne l'impression qu'on se consacre pleinement à la recherche de la vérité.
+10:30
+Mais moi, ça me rappelle le cas des industriels du tabac.
+10:40
+[sifflotement] Pour comprendre, il faut retourner dans
+10:46
+les années 50. C'est l'époque où le tabac est vécu dans la plus grande insouciance.
+11:01
+Mais cette insouciance n'allait pas durer.
+11:15
+Les soupçons s'accumulent sur la cigarette et la science progresse.
+11:25
+En décembre 1953, une nouvelle fait grand bruit. Des chercheurs viennent de provoquer un
+11:31
+cancer chez des souris en les badigeonnant de goudderons de cigarettes. [musique]
+11:37
+Face à cette découverte, une bataille s'engage aussitôt. Cette bataille, le professeur Glansz en
+11:45
+connaît les moindres détails. [musique] Au début des années 50, les preuves que
+11:51
+le tabac cause le cancer du poumon était accablante. Pour les entreprises du tabac, c'était
+11:57
+une crise parce qu'elle ne pouvait pas contester les preuves et dire "C'est faux. Elle pouvait tout juste dire "On
+12:04
+ne sait pas." Alors, les dirigeants de toutes les grandes compagnies de cigarettes se sont réunis à New York.
+12:13
+On sait maintenant qu'une réunion a eu lieu à l'hôtel Plaza en décembre 1953
+12:18
+entre les patrons des sep grandes manufacture qu'ensemble on appelle Big Tobaco.
+12:24
+Imaginons la scène.
+12:32
+Cette réunion va faire date dans l'histoire de l'ignorance.
+12:40
+Confronté au progrès de la science, les fabricants de cigarettes ont un plan.
+12:46
+Il lancent une campagne pour dire "Nous sommes conscients de ce que dit la science. Nous pensons qu'il y a des
+12:52
+problèmes et cela nous préoccupe profondément."
+13:03
+Il décide de rédiger une déclaration publique. Nous nous engageons à aider la recherche
+13:10
+sur le tabac et la santé. À ce titre, nous créons ensemble le
+13:16
+comité de recherche de l'industrie du tabac.
+13:26
+La presse publie la déclaration. L'industrie du tabac lance dans la recherche scientifique.
+13:57
+Au lieu de pourfendre la science qui accable le tabac, les cigarettiers investissent massivement dans des
+14:02
+laboratoires de recherche.
+14:12
+La mise en place d'un centre de recherche sur le tabac, elle vise pas
+14:19
+uniquement à produire du savoir, mais surtout à produire du savoir qui va à l'encontre de d'autres faits établis.
+14:26
+Donc on utilise la méthode scientifique contre la science établie. C'est
+14:32
+vraiment utiliser la science contre elle-même.
+14:37
+L'utilisation manifeste de la science contre la science est un véritable tournant.
+14:43
+Investir dans la recherche scientifique pour discréditer la science, c'est un renversement.
+14:52
+Cette décision, comment l'ont-ils mise en œuvre ? Ils ont financé ce que j'appelle des recherches de diversion.
+15:02
+[musique] L'idée par exemple c'était de financer des recherches sur la relation entre le
+15:07
+radon et le cancer du poumon ou entre la miante et le cancer du poumon.
+15:12
+Et c'est là que ça devient à la fois malin et malsin. Parce que c'est vrai, radon et amiante provoquent bien le
+15:19
+cancer. Mais leur but n'était pas de prévenir le cancer, c'était de détourner la tension
+15:25
+du tabac. Dans ce but, les laboratoires soutenus
+15:32
+par les cigaretiers définissent des projets de recherche. Les projets spéciaux, SP, tout l'arsenal de la
+15:39
+science de diversion. On recherche par exemple le cancer du poumon chez les non fumeurs.
+15:45
+On cherche son rapport avec le lieu de résidence, avec les conditions de travail, avec les habitudes personnelles.
+15:51
+On cherche sur des lapins si le cancer du poumon peut s'expliquer par des toxines ou des virus. Big Tobaco finance
+15:58
+ainsi généreusement des centaines de recherches. Certains projets sont de fait très
+16:03
+utiles comme la recherche [musique] de précurseur des maladies cardio-vasculaires. D'autres recherches sont parfaitement
+16:09
+loufoqu. Le jeune d'œuf ou le jus de tomate sur la peau favorise-t-il des tumeurs ?
+16:15
+Quelle est la relation entre le cancer du poumon et la calvici ou bien entre ce même [musique] cancer et le mois de
+16:20
+naissance ? Si vous êtes né en mars, dit une étude, vous courez plus de risque.
+16:26
+Il faut dire il y a plein de causes à tout. On peut pas établir la cause. Le but c'est de dire qu'on ne peut pas établir la cause. C'est de semer de
+16:33
+l'ignorance en noyant le poisson dans une multiplication de données.
+16:38
+La cigarette selon l'industrie, ne serait au fond qu'un facteur mineur parmi d'autres. Et 30 ans plus tard, en
+16:44
+plein débat sur les effets du tabagisme passif, les scientifiques de l'industrie emploient toujours la stratégie de la
+16:50
+diversion en la déclinant façon James Bond.
+16:59
+Et voici que l'homme à la mallette mesure la fumée dans l'air des bus londoniens.
+17:07
+[musique]
+17:14
+De retour dans son laboratoire, il a maintenant de quoi relativiser le danger du tabagisme passif dans les bus.
+17:24
+Détourner les soupçons en multipliant les suspects est une stratégie efficace, d'autant plus que le cancer du poumon
+17:30
+peut sans doute s'expliquer par une combinaison de facteurs. Recenser les différents facteurs de risque est normal
+17:36
+en science. Multiplier les pistes de recherche paraît tout à fait légitime,
+17:42
+mais cela peut être aussi bien pratique pour qui veut [musique] semer la confusion.
+17:54
+Le suspect est devenu presque impossible à inculper et c'était le but.
+18:00
+Cette stratégie est parfaitement assimilée. Elle a servi de modèle à presque tous les dénis scientifiques qui
+18:06
+ont suivi. L'industrie alimentaire, l'industrie agricole, l'industrie du tabac et
+18:14
+l'industrie pharmaceutique. Dans tous ces secteurs, on voit à l'œuvre la fabrique du doute.
+18:21
+l'histoire du tabac et c'est la même histoire pour les pluies acides, pour le trou de la couche d'ozone, pour les
+18:27
+pesticides, le changement climatique, les néonicotinoïdes, le bisphénol a la pilule contraceptive.
+18:34
+On a vu cette stratégie à l'œuvre encore et encore.
+18:41
+Les algues vertes pourraient proliférer du fait des nitrates issues de l'élevage. Aussitôt, on montre du doigt
+18:46
+les rejets des villes. L'abus de sucre pourrait provoquer des maladies cardio-vasculaires.
+18:51
+On accuse le gras dans l'alimentation. Les insecticides sont soupçonnés de tuer des abeilles. On désigne des parasites
+18:58
+et autres pathogènes naturels. Pour nous citoyens consommateur, [musique] c'est un éternel
+19:04
+recommencement. Une substance est suspectée, des batailles d'experts s'engagent et des
+19:10
+industries profitent de la confusion. Plus les industries empêchent
+19:15
+l'émergence d'un consensus scientifique, plus il aurait facile de lutter contre les poursuites judiciaires et contre la
+19:22
+réglementation. Et ça peut continuer comme ça pendant
+19:28
+des années pour échapper à toute responsabilité. Il s'agit de gagner du temps. Gagner du temps. Voilà.
+19:34
+Et c'est malheureusement une stratégie gagnante. Pour le tabac, ça fait 70 ans que ça
+19:41
+dure. Pour les énergies fossiles,
+19:47
+on en est déjà à plus de 30 ans. Dans le cas de la mortalité des
+19:53
+abeilles, le progrès des connaissances [musique] là aussi a été délibérément freiné.
+19:59
+Je crois qu'avec tout ce qui s'est passé, nous avons accumulé un retard de 20 à 30 ans.
+20:06
+Alors, ce dont on parle, c'est de décennies de désinformation et de retard.
+20:11
+Donc, ma colère monte. Je suis une scientifique en colère.
+20:19
+[musique] Pendant ce temps, les entreprises continuent d'amasser de l'argent.
+20:26
+[musique]
+20:40
+[musique] Vous savez, la connaissance progresse,
+20:46
+[musique] mais quand elle est autant freinée, il y a un vrai coup humain.
+20:56
+Des cas de maladie se multiplient. Les victimes veulent savoir de quoi elles sont malades.
+21:02
+En 2014, ce visage marque les esprits. Dwayne Johnson est atteint d'un cancer.
+21:09
+Jardinier municipal, il a été exposé quotidiennement à un déserbant, le Round Upup.
+21:19
+Produit vedette du fabricant [musique] Monsanto, c'est l'herbicide le plus vendu au monde.
+21:25
+Pour monsieur Johnson, le fabricant sait que son produit est dangereux.
+21:30
+Pour les avocats de la [musique] firme, il n'y a pas de lien suffisamment établi entre le produit et la maladie. Pas de
+21:37
+consensus scientifique, donc pas de victime à la justice d'apprécier.
+21:51
+[musique] Le tribunal a tranché et depuis la recherche n'a cessé de confirmer ce
+21:57
+jugement. [musique]
+22:03
+Mais ailleurs, des malades attendent désespérément. qui n'a toujours pas abouti. Les cancers [musique] de la
+22:08
+miante causent aujourd'hui 3000 morts chaque année. Dans les pays où la miante tue encore et
+22:14
+laisse des veuves qui exigent réparation. Il faut que les industriels sachent queon peut pas faire n'importe quoi avec
+22:21
+la vie des gens. Chaque jour dans cet hôpital le Kabou, partout où la pollution de l'air coupe le souffle ou provoque des cancers.
+22:32
+Partout où le tabac continue à faire des ravages, bien après que la recherche ait [musique] sonné l'alerte.
+22:39
+Que de temps perdu pour que la vérité scientifique ne s'impose [musique] et que de bras de fer.
+L'addiction à la nicotine
+22:50
+40 ans après que les patrons de Big Tobaco ont eu l'idée d'utiliser la science pour éviter la vérité, voici
+22:56
+leur successeur mis sur le grill par une commission d'enquête américaine.
+23:04
+Il mentent même sous serment. Ils savaient que la nicotine est addictive.
+23:11
+Et là, ils jent tous un après l'autre.
+23:25
+Quand un mensonge scientifique est patiemment construit durant des décennies, où peuvent apparaître les
+23:31
+premières fissures ?
+23:36
+Un jour de 1994, quelque part aux États-Unis, un simple employé fait le geste qui va tout changer.
+23:48
+La boîte qui l'expédie finit par arriver en Californie, à l'université de San Francisco.
+23:54
+Ce jour-là, une surprise attend le professeur Glans.
+23:59
+Le 12 mai 1994, un carton plein de documents a atterri sur mon bureau. de
+24:05
+source anonyme. Il s'agissait de documents internes provenant des plus hautes sphères de
+24:11
+l'industrie du tabac. Leurs scientifiques, leurs avocats, leurs dirigeants, leurs responsables de com et
+24:18
+il parlent très ouvertement des dangers du tabac. C'était tout simplement incroyable
+24:24
+d'être conduit en coulisse et de lire ce que ces personnes très intelligentes se disaient en toute franchise sur la
+24:31
+réalité. [musique] et d'autres documents aller suivre
+24:37
+envoyés par le mystérieux expéditeur. [musique] L'expéditeur était Mister Bots, un
+24:44
+personnage de dessin animé en forme de cigarette. On sait aujourd'hui que l'homme qui
+24:50
+signait Mr. Bots était un employé [musique] qui avait accès à ses documents,
+24:55
+mais un accès sous surveillance. Ces documents étaient dans un entrepôt
+25:01
+bien gardé. Il les glissait sous sa chemise et passait devant le garde en mangeant des chips. Ça couvrait le bruit
+25:08
+des documents lorsqu'il marchait. Ensuite, il faisait des photocopies et
+25:13
+il les remettait en place. Et voici un trésor inespéré pour le
+25:19
+professeur. C'était comme découvrir un nouveau monde.
+25:26
+Les fuites de documents se multiplient. La vérité éclate. Les patrons de l'industrie sont acculés.
+25:56
+Face aux preuves, les patrons du tabac sont finalement contraints de rendre publ des décennies d'archives secrètes.
+26:03
+juge a non seulement décidé de [grognement] mettre des amendes de milliards de dollars, mais chose plus
+26:09
+importante, il a obligé les compagnies à mettre dans le domaine public l'ensemble des documents qui sont d'une richesse
+26:15
+absolument infinie. Tous ces documents, c'étaient quelques milliers de pages au départ et
+26:21
+maintenant il y en a 93 millions.
+26:26
+Ces documents sont désormais conservés dans les archives de l'université de San Francisco. Il consignent les détails
+26:32
+d'une gigantesque manipulation de la science, les tactiques mises en œuvre, les scientifiques recrutés, les sommes
+26:39
+engagées. Parmi ces documents, une note interne de 1969 résume à elle seule ce que
+26:46
+l'industrie du tabac avait décidé de produire.
+26:51
+Le doute est notre produit car c'est le meilleur moyen de concurrencer l'ensemble des faits présents dans
+26:56
+l'esprit du public. C'est aussi le moyen d'établir une controverse.
+27:04
+La stratégie clé, c'est de créer du doute autour de la science. Le doute, c'est l'arme parfaite. C'est efficace et
+27:10
+pernicieux parce que le doute est légitime en science. C'est même le moteur essentiel de la science. On fait
+27:16
+des recherches parce qu'on pose des questions, on est curieux ou alors on doute que l'explication existante soit
+27:21
+la bonne. Donc en science, on a besoin du doute. Sans le scepticisme, sans le doute
+27:28
+argumenté, la science ne peut pas fonctionner. Le mot doute est au cœur de la science. On
+27:35
+dit toujours que la science doute. Mais attention, il y a deux types de sciences. Il y a la science établie. On
+27:40
+ne remet pas en cause aujourd'hui que la terre est ronde. On n pas de doute que les pommes tombent en gros à 9 m.8 par
+27:47
+seconde carré. Galilée l' mesuré. On peut le remesurer mais ça va donner la même chose. Il y a pas de doute là. Le
+27:53
+doute c'est la science en marche celle qu'on est en train d'étudier. Effectivement, on y met des hypothèses.
+27:59
+Donc la stratégie de douter, c'est de vouloir faire passer une science stable,
+28:05
+accepté, établie comme étant encore soumise au doutes. Donc les industriels
+28:10
+du tabac se sont emparés d'une vertu pour en faire un vis.
+28:17
+Pour disséminer le doute, l'industrie du tabac employait [musique] une armée de scientifiques ainsi qu'un bataillon de
+28:23
+porte-parole envoyé devant les caméras. [musique] We simply don't know scientifically
+28:30
+what makes [musique] a normal healthy cell
+28:44
+[musique] le projet porte-parole revendique 4300 interviews et un million et demi de kilomètres à travers
+28:50
+l'Amérique pour animer des conférences. [musique]
+29:01
+Mais aucun porte-parole ne fait mieux que l'animateur vedette [musique] Morton Downy. Ce jour-là, il veut la peau d'un
+29:07
+scientifique antitabac. [musique]
+29:20
+[acclamation]
+29:29
+La controverse règne et le doute l'emporte parce que la fabrique de l'ignorance est montée en puissance.
+29:40
+Voilà ce que ces millions de documents ont rendu public.
+29:46
+Cette man passionne les historiens et les lanceurs d'alerte. Elle a même inspiré une nouvelle discipline
+29:52
+universitaire. Naomiques enseigne à ses étudiants à
+29:59
+repérer dans l'histoire les entraves délibérées à la science.
+L'agnotologie : l'étude de l'ignorance
+30:05
+La découverte de tout cette historique de tromperie a fait naître un domaine d'étude intellectuelle, un nouveau champ
+30:11
+académique qui s'appelle la gnotologie. Ça signifie l'étude de l'ignorance.
+30:17
+La gnotologie est née. Désormais, des universitaires décortique les ressorts de notre ignorance.
+30:25
+S'occuper de ce que l'on ne sait pas, un objet d'étude bien singulier.
+30:31
+À première vue, il est paradoxal d'étudier quelque chose qui par définition n'est pas là.
+30:37
+Au début, on se moquait de nous. Les gens pensaient qu'il n'était pas académique d'étudier l'absence de connaissance. l'ignorance.
+30:45
+Mais je crois que les gens rient un peu moins maintenant et ils commencent à s'inquiéter parce qu'ils sentent bien à quel point le
+30:51
+phénomène pourrait se répandre.
+30:58
+Qu'est-ce qui nous empêche de savoir ? Cette question grandit
+31:03
+et elle amène les spécialistes de l'ignorance à sortir de leurs universités et à prendre parole
+31:08
+publiquement.
+31:23
+On a au fond l'émergence d'un nouveau concept de l'ignorance. Jusque là, l'ignorance c'est simplement ce qu'on ne
+31:29
+connaît pas et qu'on va peut-être connaître un jour par des recherches. Maintenant, on s'aperçoit que non, on
+31:35
+peut produire activement de l'ignorance. Et nous voici invités à chercher ce qui
+31:41
+fait obstacle à notre savoir, ce qui enrille les progrès de la science volontairement ou non et parfois même ce
+31:48
+que nous préférons ignorer.
+31:57
+Démêler tout cela n'est pas une mince affaire. C'est pourquoi l'étude de l'ignorance ou la gnotologie avance avec
+32:04
+méthode et c'est un domaine fascinant à la
+32:09
+croisée de la psychologie, la sociologie, l'histoire, les sciences politiques, les sciences cognitives,
+32:15
+l'informatique, la science des réseaux. Ces disciplines peuvent nous aider à
+32:21
+comprendre comment l'ignorance est produite et comment on peut s'en protéger.
+32:29
+Cette prise de conscience n'en est qu'à ses débuts et c'est une course qui s'engage
+32:35
+[musique] car la production d'ignorance stratégique ne cesse jamais de se perfectionner.
+32:42
+Pour la débusquer, il faut souvent plonger dans le détail des pratiques scientifiques.
+32:56
+Afin de savoir si un produit est dangereux, la recherche propose un arsenal [musique] de méthodes très différentes.
+33:02
+Prenons le DDT, un insecticide miracle que l'on a répandu partout après guerre.
+33:12
+Comment savoir si un tel produit cache en fait un danger ?
+33:17
+[musique]
+33:26
+Plusieurs voix de recherche sont possibles et chaque voix soulève des questions de méthodes.
+33:34
+Les spécialistes de l'expérimentation animale doivent se demander par exemple quelle dose administrer aux animaux.
+33:42
+Les biologistes qui observent l'effet de [musique] la substance sur nos cellules se demandent comment faire en sorte que
+33:48
+rien ne fosse leurs observations. Enfin, il y a les épidémiologistes qui
+33:54
+comparent statistiquement les populations exposées au produits aux populations non [musique] exposées.
+34:00
+Eux aussi se posent des questions. Pour que les statistiques soient fiables, combien de [musique] personnes interrogées ? Comment les sélectionner ?
+34:09
+Quelle que soit la voie empruntée, tout est une question de méthode pour garantir des [musique] résultats solides.
+34:18
+C'est pourquoi la communauté scientifique s'applique à définir les moindres règles, les moindres paramètres
+34:23
+de chaque expérience pour que la recherche puisse progresser d'un résultat valide à l'autre. Mais il
+34:29
+suffit d'une expérience mal conçue, d'une règle mal définie pour faire dérailler le progrès scientifique.
+34:40
+Ce que l'on appelle les protocoles de la recherche sont donc les points névralgiques, le talon d'Achile de la
+34:45
+science et s'il suffisait de s'en prendre au protocole pour orienter les conclusions
+34:51
+des recherches, voire pour les rendre carrément aveugles.
+34:58
+Écoutez moi, je vais vous dire pour prouver que quelque chose existe ou n'existe pas, je vous fabrique le
+35:03
+protocole qui permettra de le faire à coup sûr. Nul n'est mieux placé qu'un défenseur de
+35:08
+la science pour expliquer ce qui la rend vulnérable. Il faut être un peu du métier, faut connaître un peu les trucs mais vraiment
+35:15
+j'aurais aucun mal à vous fabriquer un protocole. Vous me dites par exemple, je veux montrer que la poudre de perlin pimpin donne des ulcères de l'estomac.
+35:24
+et ben je peux vous faire un protocole où je suis absolument certain de trouver ce résultat et c'est pour ça que le
+35:30
+protocole doit être bien fait et qui doit être jugé par des gens indépendants qui doivent regarder si réellement il va
+35:36
+permettre de répondre à la question réellement. Marcel Goldberg est épidémiologiste,
+Le tabac contre l'épidémiologie
+35:43
+l'un de ces chercheurs qui étudie dans les statistiques ce qui risque d'affecter la santé des population.
+35:50
+Sa propre discipline a fait l'objet d'attaques innombrables.
+35:56
+Un jour de 1999, il reçoit une invitation à un colloque.
+36:02
+Il décide de s'y rendre.
+36:11
+Il arrive en Belgique à Bruxelles.
+36:18
+Il doit prendre part à une conférence intitulée Les bonnes pratiques en épidémiologie.
+36:24
+Il y avait un orateur qui était vraiment une référence internationale dans le domaine. Je me réjouissais beaucoup de le rencontrer parce que je l'avais
+36:30
+jamais encore rencontré. Van Fenstein, c'est quelqu'un que tous les épidémiologistes connaissaient au
+36:36
+moins de réputation et puis parlait juste avant moi et alors m'a surprise absolument,
+36:42
+il a dénigré l'épidémiologie d'une manière absolument brutale. Il est venu à cette réunion pour dire que
+36:47
+l'épidémiologie c'était que du pipo, que il y avait pas de bonne pratique en épidémiologie, ce qui était quand même
+36:53
+effectivement plus que surprenant quand même. Une
+36:58
+référence mondiale de l'épidémiologie qui attaque sa propre discipline. Quelle intrigue ce colloque cachait-il ?
+37:07
+Situons le contexte. À cette époque, le débat fait rage sur les dangers du tabagisme passif et sur l'interdiction
+37:14
+de la cigarette dans les lieux publics. Car la recherche pointe les risques encourus par les non fumeurs.
+37:22
+Les industriels savaient qu'ils avaient un gros problème et c'est à ce moment-là qu'on les a vu s'en prendre à l'épidémiologie.
+37:29
+Voici les échanges entre dirigeants qui disent "La bonne stratégie offensive serait d'envoyer nos consultants sur le
+37:36
+terrain pour tenter de corriger l'épidémiologie."
+37:42
+Corriger l'épidémiologie. Voici le programme. D'un côté, une sommité dénonce la
+37:48
+fragilité de sa discipline tandis que de l'autre côté, l'industrie propose de la
+37:53
+renforcer par de nouvelles règles. Quelle règle ?
+37:59
+En épidémiologie, on peut étudier chez les non fumeurs l'effet du tabagisme passif.
+38:04
+D'abord, on compte les cancers chez ceux qui ne fréquentent pas de fumeurs. Puis l'on compare avec une population
+38:10
+équivalente mais exposée au tabagisme passif. Chez ces personnes exposées, on trouve
+38:17
+plus souvent un cancer. Ce risque associé au tabagisme passif,
+38:23
+les épidémiologistes l'ont mesuré.
+38:29
+Il découvrait que le tabagisme passif augmente le risque de cancer du poumon chez les non fumeurs de 20 à 30 %.
+38:36
+[musique] Ce qui signifie un ratio de 1,2 1,3.
+38:44
+Seulement voilà, toute étude statistique comporte par nature une part d'imprécision.
+38:51
+C'est pourquoi les spécialistes définissent des règles pour décider si une étude est probante ou non. Voici
+38:57
+l'angle d'attaque. Les industriels du tabac ont essayé d'établir une norme selon laquelle tout
+39:03
+ratio inférieur à deux ne valait pas la peine d'être prise en compte.
+39:08
+Autrement dit, toute étude qui ne montrerait pas au moins un doublement du risque ne serait pas assez probante.
+39:15
+L'industrie veut faire admettre qu'en dessous de deux, ça ne compte pas.
+39:20
+Si cela devient un seuil minimum, alors il est impossible à atteindre parce que précisément le tabagisme passif ne
+39:26
+double pas le risque de maladie cardiaque et de cancer. Et donc ils ont dit bah voilà on met
+39:32
+deux et comme ça toutes les études qui montrent un effet doivent toutes jeter la poubelle sans exception. Ça n'a aucun
+39:38
+sens scientifique. C'est une escroquerie scientifique. Car la manœuvre consistait bien à rendre
+39:44
+l'épidémiologie aveugle au danger du tabagisme passif.
+39:50
+[musique]
+39:56
+J'ai découvert que cette manifestation scientifique à laquelle j'avais été invité était en fait organisée par un
+40:01
+fabricant de tabac. Donc c'est un peu une embuscade. Oui, on a essayé de me faire tomber dans un piège quoi. Je
+40:08
+savais bien qu'il y avait des pratiques comme ça, mais enfin personnellement c'est les premières fois où j'y a été confronté vraiment frontalement quand
+40:15
+même brutalement comme ça. Les organisateurs voulaient convaincre le professeur Colberg. Peut-être
+40:21
+[musique] voulait-il aussi le recruter. Les industriels sont très malins. Ils
+40:27
+envoient des gens à des réunions scientifiques. Ils essaient de repérer les articles dans lesquels l'auteur critique ses propres collègues. Ils vont
+40:34
+aux présentations, ils écoutent puis à la fin ils abordent les scientifiques en leur disant "Il me semble que vous êtes
+40:40
+un peu critique sur la façon dont vos collègues traitent telle question." Et si la personne répond "Oui, c'est vrai."
+40:46
+Alors, ils enchaînent. Ça vous dirait de déjeuner avec moi pour que je vous parle de mon projet ?
+40:52
+Si on trouve ce genre de scientifique, si on les traite bien, qu'on les emmène déjeuner et qu'on leur donne le sentiment qu'ils sont appréciés, ça
+40:59
+suffit souvent, même sans les payer. [musique]
+41:05
+Alvaninstein, l'orateur si surprenant du colloque scientifique, avait lui-même été recruté.
+41:11
+Les archives secrètes du tabac ont révélé depuis que le célèbre épidémiologiste était rémunéré pour
+41:17
+produire des travaux scientifiques surmesure histoire de trouver des failles dans
+41:22
+l'épidémiologie. Big Tobaco s'est ainsi créé méthodiquement une écurie scientifique.
+41:29
+Partout où la législation antiaitabac menaçait, les chercheurs étaient approchés.
+41:35
+Une opération à l'échelle planétaire coordonnée entre les marchands de tabac. Philip Maurice en Europe et à Hong Kong,
+41:41
+RG Renols aux Philippines, British American Tobacco [musique] à Taiwan ou au Costa Rica.
+41:52
+La recherche ainsi noyauté, on devait pouvoir fumer encore longtemps sans état d'âme, sans s'inquiéter des non fumeurs.
+42:01
+Mais parfois les manœuvres échouent.
+42:08
+Dans de nombreux pays, il est maintenant admis que le tabagisme passif tue.
+42:17
+La bataille des bonnes pratiques en épidémiologie s'est soldé par une défaite pour l'industrie.
+42:23
+Mais d'autres batailles s'ouvrent à chaque instant. [musique] Régulièrement, une innovation arrive sur
+42:29
+le marché et avec elle son lot de soupçon. Ces nouveaux produits menacent-ils notre
+42:35
+[musique] santé et surtout à quelle dose ? C'est la grande question, celle qui
+42:40
+donne lieu aux batailles les plus terribles.
+Le plastique contre la toxicologie
+42:50
+L'une de ces batailles est née dans ce laboratoire. Elle a depuis bousculé la vie de Carlos
+42:56
+Sonenshine et Anna Soto, tous deux biologistes.
+43:01
+C'est un jour de 1989. Cela fait des années qu'il cherche à percer les mystères de la prolifération cellulaire
+43:07
+dans le cancer. Soudain, sous leurs yeux, des cellules
+43:13
+témoins cultivées en tube à essai se mettent à proliférer sans raison apparente.
+43:20
+C'était un choc. Nous ne pouvions pas l'expliquer. Alors, nous avons revu toute notre méthodologie. Où avions-nous
+43:27
+fait une erreur ? C'était une vraie enquête à la Sherlock Holmes pour essayer de découvrir d'où
+43:34
+cela provenait parce que la première chose à faire, c'était d'identifier l'origine.
+43:40
+Dans ce laboratoire sécurisé, soumis à de strictes procédures, quelle pouvait être la source de cette prolifération
+43:46
+inattendue ? Nous avions un nombre incalculable de coupables possibles.
+43:52
+Il vérifient et revérifi l'ensemble de leur procédure. Ils passent en revue chacun des
+43:58
+instruments du laboratoire. 4 mois de suspense.
+44:04
+Et enfin, ils tiennent le coupable, les tubes de la centrifugeuse.
+44:12
+Ils sont faits d'une matière qui devrait être inerte mais qui ne l'est pas. Ce plastique contient et [musique]
+44:18
+disperse une substance qui agit comme une hormone, l'ostrogène.
+44:25
+Carlos et moi étions très perturbés par cette découverte. Pour nous, c'était un vrai souci.
+44:31
+Voilà un produit qui imite une hormone.
+44:36
+On ne s'attend pas à le trouver dans un récipient en plastique. Si l'on trouve ici une telle substance,
+44:43
+où il y en a-t-il ailleurs dans les jouets ? les bouteilles, les contenants
+44:48
+alimentaires [musique] dans tous les plastiques qui finissent dans l'environnement et cela affecte-t-il notre organisme ?
+44:56
+Toute la question, [musique] c'est d'établir les doses auxquelles le public peut être exposé sans risque
+45:01
+majeur pour pour sa santé. Et cette question [musique] là, c'est vraiment la mère de toutes les batailles.
+45:08
+L'effet d'un produit X sur la santé, c'est ce qu'étudie la toxicologie.
+45:13
+La règle admise depuis des siècles est simple et semble de bon sens. L'effet est proportionnel à la quantité
+45:18
+[musique] absorbée. C'est vrai pour le sucre, c'est vrai pour le gras, c'est vrai pour n'importe
+45:25
+quel produit. C'est la dose qui fait le poison [musique] d'après la règle des
+45:30
+toxicologues. Ce qui signifie que sous une certaine dose, rien n'est un poison.
+45:37
+Selon cette règle, une matière plastique qui a les caractéristiques [musique] d'une hormone et qui finit par exemple
+45:43
+dans le bec d'un bébé ne poserait pas forcément de problème car la quantité d' strogène de synthèse
+45:50
+qu'il ingère au passage est infime. Vrai ou faux ? Voici la bataille qui
+45:56
+s'engage.
+46:05
+Il y a une expérience que va conduire un chercheur américain à l'université du Missouri qui s'appelle Fred Vomsal et qui va être la première expérience
+46:12
+contrôlée sur des animaux de laboratoire pour essayer d'évaluer l'activité d'un plastifiant très banal qui s'appelle le
+46:18
+bisphénol A. Ça a la même structure qu'un médicament
+46:24
+estrogénique. Ils utilisent une hormone sexuelle pour fabriquer du plastique.
+46:30
+C'est dingue. Durant des années, le professeur Vampsal
+46:36
+et son équipe observent [musique] des souris exposées à différentes doses de bisphénol A.
+46:42
+La dissection de leurs appareils génitaux montre des perturbations de toutes sortes. Des prostates trop
+46:47
+grosses, une production de sperme trop faible. Puis il diminue encore les doses jusqu'à
+46:54
+étudier l'effet du bisphénol A niveau extrêmement faible d'une hormone sexuelle sur des souris [musique] au
+47:00
+stade fétal.
+47:06
+Pour mesurer les traces du produit, ils explorent ce qui se passe aux limites de la détection sur les machines les plus
+47:11
+sensible et ce qu'il découvre bouleverse la connaissance scientifique.
+47:18
+[musique] Les effets observés sur le système reproducteur apparaissaient à un niveau
+47:25
+25000 fois inférieur à la dose qu'on croyait sans effet jusque-là.
+47:31
+C'était un vrai choc. C'est considérable et c'est considérable
+47:37
+pour plusieurs raisons. La plus importante d'entre elles étant que une partie de ces substances peut avoir des
+47:44
+effets plus importants à des doses infinitésimales qu'à des doses plus fortes. Et pourquoi c'est important ?
+47:51
+simplement parce que la toxicologie réglementaire teste la nocivité de ces molécules à hautees dose et ne teste
+47:58
+jamais ou extrêmement rarement la nocivité de ces molécules aux doses auxquelles les humains sont
+48:04
+habituellement exposés qui sont des doses infinitésimales. Or à dose très faible, le bisphénol A
+48:11
+n'agit pas comme un poison classique. Il agit en perturbateur endocrinien.
+48:18
+Il bouscule nos hormones, ces molécules qui régulent entre autres notre système reproducteur.
+48:25
+Dès les plus petites dose observable, il peut avoir des effets dévastateurs.
+48:30
+Autrement dit, entre la dose et l'effet d'un produit, la recherche commence à découvrir des relations très
+48:36
+inattendues. Voilà qui bousculent les toxicologues.
+48:42
+Tout d'un coup, on a une une communauté scientifique qui vient dire à une autre : "Tout ce que vous faites depuis toutes ces [musique] années, bah c'est faux."
+48:48
+Et ça, c'est très très difficile à entendre quand on a un scientifique parce que ça remet en cause qu'ils ont tout simplement appris euh à
+48:54
+l'université. Et c'est très difficile hein de de revenir comme ça, de remettre en cause euh tout ce qu'on croit et tout
+49:00
+ce qui a forgé finalement une activité scientifique pendant de de très nombreuses années. Nous contestions leur dogmes.
+49:07
+La communauté des toxicologues ne l'a pas accepté. Ils ont dit qu'il réfutaient tout ça.
+49:17
+La résistance [musique] des toxicologues était de bonne foi. Elle était aussi providentielle pour les fabricants de
+49:23
+plastique. On ne fait pas toujours dérailler la science volontairement.
+49:29
+Il arrive que certaines personnes à leur insu servent les intérêts de ceux qui veulent produire une ignorance
+49:35
+stratégique. Il y a bien des façons de produire de
+49:41
+l'ignorance, des façons malveillantes, des façons involontaires ou même en étant bien intentionné au départ.
+49:48
+Il est donc très important pour nous d'étudier toutes les manières dont l'ignorance est produite parce que tous
+49:54
+ceux qui la produisent ne sont pas nécessairement mauvais mais certains oui.
+50:02
+D'ailleurs, le professeur Vsal allait bientôt être confronté aussi à des réactions plus offensives
+50:08
+car ses recherches sur le bisphénol A menace des géants.
+50:14
+[musique] [musique]
+50:22
+Ce produit chimique génère aujourd'hui 2,4 millions de dollars de bénéfices par heure. J'ai bien dit par heure.
+50:33
+[musique] C'est comme si on avait marché sur le pied d'un éléphant.
+50:41
+L'article scientifique de Frédéric Vamsal est sur le point de paraître quand un représentant de l'industrie
+50:47
+vient lui proposer un arrangement pour suspendre la publication.
+50:54
+On était furieux qu'il pense pouvoir acheter notre silence. L'article
+51:01
+est publié, la pression se fait plus forte.
+51:12
+On m'a dit qu'ils avaient des détectives privés qui me suivaient et fouillent nos poubelles pour trouver de la drogue, des
+51:18
+documents ou je ne sais quoi.
+51:24
+Ils ont fiché la trouille à ma femme. Elle avait peur qu'il me tue.
+51:31
+Dans le même temps, l'industrie soutient des recherches alternatives grâce auxquelles année après année, ces
+51:38
+porte-paroles défendront bec et ongles une idée simple. Les faibles doses ne peuvent pas être dangereuses.
+51:45
+[musique]
+51:52
+[musique]
+52:01
+[musique] Moi je dis une chose, les industriels en
+52:08
+disent une autre. Donc, il fallait expliquer d'où provenait cette différence de discours.
+52:17
+Vamsal veut comprendre. Il collectionne les études publiées sur le sujet et en véritable agnotologue, il se mettent à
+52:25
+enquêter pour savoir pourquoi leur conclusion diverge. Je n'ai pas beaucoup dormi à cette
+52:31
+époque. J'ai bu beaucoup de café. Sa conclusion, l'effet du bisphénol A à
+52:38
+très faible dose est confirmé par 93 % des études publiques, mais par aucune
+52:44
+des études financées par l'industrie. Et enfin, il découvre la raison majeure
+52:49
+de ce décalage. Mieux qu'un mensonge, un vrai tour de pass-p en labo.
+52:57
+Ils ont consacré beaucoup de temps et d'effort pour mettre au point une étude qui montrerait que ce produit chimique
+53:03
+est sans effet. Comment s'y prendre ? Trouvons d'abord
+53:10
+le bon modèle animal. Tout commence dans des catalogues, des catalogues de souris et de rats de laboratoire.
+53:18
+On les choisit selon leurs paramètres biologiques. On les commande surmesure, customisé selon les besoins de
+53:24
+l'expérience à mener et on se les fait envoyer à son laboratoire.
+53:33
+Les industriels utilisaient un animal bien particulier. Ils l'ont élevé pour être obèses et
+53:39
+avoir de très haut niveaux d'ostrogène.
+53:47
+C'est ce rat là qu'ils ont choisi pour essayer de montrer que le bisphénol A n'est pas dangereux.
+53:56
+Si vous cherchez à montrer que le bisphénol A n'est pas une molécule estrogénique,
+54:01
+alors vous sélectionnez un rat chez qui le bphénol A ne se transforme pas en estrogène.
+54:11
+En laboratoire, c'est facile. On sait quelles souches de rat sont sensibles à telle ou tel composé et lesquelles ne
+54:18
+sont pas sensibles. Il faut donc faire très attention au type de rat que l'on choisit. parce
+54:24
+qu'on peut se tromper et on peut se tromper soit parce qu'on ne sait pas, soit parce qu'on sait trop
+54:30
+bien. Un rat pour disculper le bisphénol A. Un
+54:36
+tour de plus dans le sac des illusionnistes de la science.
+54:41
+Comment peut-on faire ça ? Ils savent que nous les savons corrompus. Ils savent qu'on a aucun
+54:49
+respect pour eux. C'est un grave problème de santé publique qui est occulté.
+54:57
+Aujourd'hui, ce qu'on observe, c'est une très forte augmentation de certaines maladies. Trouble du métabolisme,
+55:02
+obésité, diabète, cancer hormonodépendant, trouble du neurocomport, infertilité.
+55:08
+Dans cette explosion des cas, les perturbateurs endocriniens sont des suspects majeurs car nos organismes en
+55:14
+sont tous imprégnés. Pourtant, un suspect comme le bisphénol A s'en sortira toujours.
+55:21
+On est condamné à l'ignorance des effets réels de ce produit. Si toute la population est imprégnée à des faibles
+55:28
+doses d'un produit, vous perdez la possibilité d'avoir une preuve scientifique
+55:33
+rigoureusement établie des effets sanitaires de ce produit. Puisque tout le monde est exposé. Vous pouvez pas
+55:40
+comparer ceux qui sont exposés avec ceux qui ne sont pas exposés. Et donc on ne saura jamais probablement l'étendue,
+55:46
+toute l'étendue des effets euh du bisphénol A sur la population [musique] humaine. Un produit dangereux dont les victimes
+55:53
+sont invisibles. Une résistance de bonne foi de scientifiques ébranlés,
+55:59
+des intimidations contre un chercheur qui gêne, des rats choisis pour égarer
+56:04
+la recherche. Le progrès de nos connaissances est ralenti de bien des manières.
+56:12
+Il a fallu plus de 20 ans pour que les perturbateurs endocriniens commencent à être interdits à tout petit pas et dans
+56:19
+quelques pays seulement. Président, madame la ministre, mes chers collègues, nous sommes responsables de
+56:25
+la santé de nos concitoyens. Faudra-t-il attendre pour le bisphénol encore de nouvelles études et des
+56:32
+preuves supplémentaires madame la ministre attendre le bon vouloir de l'industrie
+56:38
+quand ils choisissent d'autoriser ou d'interdire un produit suspect les décideurs font toujours face au progrès
+56:44
+de la science autant qu'à ses freins. Nous allons mes chers collègues passer
+56:49
+au vote de cette proposition de loi. Donc l'enjeu c'est que les décisions
+56:56
+politiques se fondent sur des faits. Soit une politique s'appuie sur les meilleures preuves disponibles, soit
+57:02
+elle est conçu pour satisfaire une industrie en particulier et sa quête de profit.
+57:08
+Dès que l'on cesse de fonder les politiques sur des faits, on renonce à la démocratie.
+57:13
+Il ne reste plus que des gens qui s'étrippent sans aucun rapport avec les faits.
+57:21
+Il peut-être en verre ou en plastique, mais désormais le biberon c'est sans [musique] bisphénol A.
+57:26
+Cet après-midi, le parlement a interdit la vente et la fabrication des biberons qui en contiennent. Mais l'interdiction
+57:32
+[musique] porte seulement sur les biberons. Ce jourlà, l'interdiction ne concerne qu'un seul perturbateur endocrinien
+57:38
+présent dans un seul article vendu dans un seul pays. Une victoire au comptegoutte. [musique]
+L'appel de Heidelberg
+58:06
+Alors, que peut-il se passer quand une catastrophe d'une ampleur planétaire est en marche ? Quand la Terre elle-même
+58:12
+paraît menacée par les excès de l'air industrielle ? Les observations scientifiques semblent
+58:18
+sans appel. Cette fois, comment peuvent réagir les industriels ?
+58:33
+C'est l'événement de l'année 1992. 110 chefs d'état se rassemblent pour le
+58:38
+premier sommet de la Terre. De grandes décisions sont attendues. La pression écologique prend la voie d'une
+58:45
+jeune fille de 12 ans.
+58:54
+[musique] L'événement Rio, c'est pour la première
+59:01
+fois la communauté internationale qui prend au sérieux les sciences de l'environnement. Donc tout un ensemble
+59:07
+de sciences qui sont des sciences du diagnostic et qui nous alertent sur les effets du développement économique sur
+59:13
+l'environnement et la santé.
+59:26
+Tout à coup, la science a découvert la pollution et la pollution c'est mal. Ça provoque le cancer. La science a
+59:32
+découvert le trou de la couche d'ozone et ça c'est la faute des CFC. Là, on a un problème, il faut le résoudre.
+59:39
+Ce faisant, les industriels sont ceux qui sont dans la mire. C'est eux qui sont visés.
+59:46
+Et eux répondent une minute. Tout ça ça signifie qu'on doit introduire des contrôles de pollution coûteux
+59:53
+et changer la façon de faire des affaires. Non non non, on veut pas de ça.
+59:59
+Et là, ils ont déclenché une contre-attaque. Mais quelle contre-attaque !
+1:00:07
+Face à l'ampleur des dégâts environnementaux, il ne suffit plus d'attirer l'attention sur des suspects alternatifs
+1:00:13
+et l'on ne masque pas cela en truquant de simples expériences en labo.
+1:00:19
+Pour peser sur les décisions cette fois, il faut autre chose.
+1:00:24
+Et soudain, paraît un texte signé par des centaines de scientifiques très prestigieux. L'appel d'idelberg. L'appel
+1:00:32
+d'Hidelberg se présente comme un message de l'élite scientifique aux dirigeants du monde et il commence par un soutien
+1:00:37
+ambigu à l'écologie. Nous exprimons la volonté de contribuer pleinement à la préservation de notre héritage commun,
+1:00:43
+[musique] la Terre. Toutefois, nous nous inquiétons d'assister à l'aube du 21e siècle à l'émergence d'une idéologie
+1:00:50
+irrationnelle qui s'oppose au progrès scientifiques et industriels et nuit au développement économique et social.
+1:01:05
+Cette petite ville tranquille et bien loin du Brésil est le berceau de ce texte.
+1:01:10
+2 mois avant le sommet de Rio, un colloque a rassemblé ici des scientifiques inquiets. Pour eux, la
+1:01:17
+pression sur l'industrie est le fait d'écologistes irrationnels. Il faut défendre la raison scientifique
+1:01:23
+contre ces fanatiques. campagne de terrorisme intellectuel qui sont lancé
+1:01:29
+depuis une dizaine une quinzaine d'années à propos de menaces qui sont
+1:01:36
+imaginaires. J'affirme, elles sont imaginaires. Les participants adoptent le texte de l'appel et les organisateurs le font
+1:01:43
+circuler dans les universités et les laboratoires pour recueillir les signatures d'autres scientifiques.
+1:01:52
+Ce texte arrive par courrier à l'institut Max Planck de Götingen entre les mains d'Evin Neer,
+1:01:59
+l'un des scientifiques les plus envu dans le monde car il vient d'être couronné par le prix Nobel de médecine.
+1:02:10
+Tout a commencé par un courrier que j'ai reçu d'une personne qui se présentait comme le coordinateur de l'appel
+1:02:16
+d'idelberg. Dans ce courrier, on me demandait de signer cet appel.
+1:02:23
+Signer ou ne pas signer ? Un prix Nobel ce serait un soutien de
+1:02:28
+poids. Le professeur Néer choisit de signer l'appel
+1:02:34
+et la suite dépasse toutes les espérances des organisateurs. Des milliers de signatures afflues du
+1:02:40
+monde entier, des scientifiques, des intellectuels, des grands penseurs et les trois/4 des lauréats du prix
+1:02:46
+[musique] Nobel. Tous soutiennent la déclaration d'Idelberg.
+1:02:54
+Victoire contre Rio mais une victoire pour qui ?
+1:03:09
+C'est bien évidemment un triomphe pour le commanditaire de ce texte. Et le commanditaire de ce texte, on le connaît
+1:03:14
+aujourd'hui, c'est l'industrie de la miante. Cette fibre minérale utilisée comme isolant et cetera, c'est
+1:03:19
+l'industrie de la miante qui a suscité cet appel d'Idelberg. Pourquoi l'amiante ? À cette époque, ces
+1:03:26
+dangers sont dénoncés par les sciences de l'environnement. Pour l'industrie, il fallait disqualifier ses recherches
+1:03:32
+gênantes. C'est toute l'habileté de l'appel d'idelberg.
+1:03:42
+Quand on lit le texte tel qu'il est présenté, il soutient les objectifs de Rio et il
+1:03:47
+s'érige contre la pseudoscience.
+1:03:53
+C'est quelque chose que beaucoup de scientifiques peuvent signer sans problème.
+1:03:58
+Un des points forts du texte, un de ses sous-entendus, c'est de renvoyer tout un
+1:04:04
+ensemble de disciplines scientifiques à une pratique irrationnelle. À l'époque les sciences de
+1:04:10
+l'environnement c'est quelque chose qui émerge comme nouvelle science et beaucoup de savants disent c'est pas la
+1:04:16
+vraie science science d'environnement c'est pas une science de laboratoire ces jeunes gens sont des phyoécologistes
+1:04:21
+autrement dit des scientifiques qui étudient les associations de plantes dans un milieu donné
+1:04:26
+c'était vu comme étant des gauchistes des environnementalistes des IPI tout ça
+1:04:33
+mélangé donna pas beaucoup de crédit à ce domaine émergent
+1:04:39
+vu depuis Heidelberg, les sciences de l'environnement. C'est ça.
+1:04:50
+Il semblait que la science devait être défendue contre ses ennemis de la science.
+1:04:56
+Le professeur Néer pensait signer un plaidoyer pour la rationalité scientifique et le progrès.
+1:05:01
+Il a fait le jeu à son insu d'une industrie menacée. Bien sûr que l'on se sent dupé quand
+1:05:08
+après coup on se rend compte qu'il y a eu manipulation. C'est de la tromperie, c'est clair.
+1:05:14
+La tromperie repose au fond sur un concept tout simple. L'appel d'idelberg se place évidemment
+1:05:21
+du côté de la science et du côté de la bonne science. C'est une rhtorique qu'on voit apparaître dans les années 80, la
+1:05:27
+fin des années 80 aux États-Unis. Cette opposition entre bonne science, sound science et mauvaise science, junk
+1:05:33
+science. Donc entre la science fondée sur des preuves et le déni, la bataille se joue
+1:05:39
+aussi dans le langage. Chacun s'approprie le langage à ses propres fins.
+1:05:48
+Une des techniques du déni, c'est de déformer le langage et de renverser le
+1:05:53
+sens des mots.
+1:06:03
+Avant, quand on parlait de la bonne science, les gens savaient qu'il s'agissait d'une science fiable qui, par exemple peut être reproduite. Mais les
+1:06:10
+industriels ont tourné ça à l'envers. Ils ont commencé à utiliser l'expression bonne science pour décrire la recherche
+1:06:16
+telle qu'ils l'aiment. la recherche de diversion et ils ont fait passer la vraie science pour de la mauvaise
+1:06:21
+science et ça va conduire à classer tous les
+1:06:27
+chercheurs qui travaillent à documenter des risques et à alerter sur les risques
+1:06:33
+de substances dangereuses par exemple du côté de la mauvaise science, de l'hystérie, de l'irrationalité. C'est
+1:06:39
+une véritable prouesse de communication d'avoir réussi à manipuler les idées, à
+1:06:44
+les retourner et à introduire ça dans le débat public.
+Junk Science et réseaux sociaux
+1:06:50
+Imaginons un monde où nous serions exposés au nom de la bonne science à des affirmations telles que les survivants
+1:06:57
+d'Hiroshima vivent plus vieux et ont moins de cancer. Le roundup de Monsanto ne cause pas le cancer. Les enfants ne
+1:07:04
+sont pas plus vulnérables aux produits chimiques dans l'air. Les gaz d'échappement sont sans danger. De
+1:07:10
+telles affirmations existent bien. Elles pulent sur certains sites d'information scientifique. Celles-ci viennent du site
+1:07:16
+Junk Science qui se veut l'arbitre entre la bonne science et la mauvaise science. Son fondateur est un habitué des
+1:07:23
+tribunes d'experts.
+1:07:41
+Steve Miloy se [musique] présente en spécialiste de la démystification scientifique.
+1:07:46
+Le voici par exemple qui parle de développement durable.
+1:07:54
+there air
+1:07:59
+[musique] bien des organisations en appellent à la
+1:08:05
+bonne science. Elle se présente comme les portees-paroles désintéressés de citoyens ou de scientifiques
+1:08:11
+indépendants. Elle parle de bisphénol A, des sources d'énergie, de la disparition
+1:08:18
+des abeilles, du climat, des compléments alimentaires, du bien-être animal, du pétrole de chiste. Aucun lien affiché
+1:08:24
+avec l'industrie. En apparence de simples organisations de terrain.
+1:08:31
+Ces organisations de terrain donnent l'impression qu'elles représentent la volonté authentique des gens. Elles sont mises en place par les industriels et
+1:08:37
+conçues pour apparaître comme des mouvements citoyens. Mais c'est faux.
+1:08:44
+Avec ces faux mouvements de citoyens ou de scientifiques, il s'agit de créer une illusion. L'illusion d'une foule.
+1:08:54
+Nous sommes des créatures sociales. Qu'on le veuille ou non, on gardera toujours une opinion si on pense que
+1:08:59
+tout le monde autour de nous partage cette opinion. Donc pour ceux qui veulent manipuler l'opinion publique, le
+1:09:05
+but c'est de créer l'apparence d'un vaste soutien pour une opinion. [musique] Parce que si j'arrive à vous convaincre
+1:09:11
+que tout le monde est d'avis que la terre est plate, alors tôt ou tard vous pouvez commencer à le croire aussi.
+1:09:19
+Tous unis dans l'illusion. Et quel que soit le sujet scientifique, créer une communauté d'opinion de toute
+1:09:26
+pièce n'a jamais été aussi facile. Aujourd'hui, pour dire oui ou non au
+1:09:31
+diesel, à l'homéopathie, à la cigarette électronique, on clique, on like, on tweete, on retweet. La foule désormais,
+1:09:40
+c'est cela. Anonyme, planétaire, les réseaux sociaux
+1:09:46
+ressemblent au moyen idéal pour entretenir des communautés d'opinion.
+1:09:58
+Ici, on scrute cette discussion globale. On peut faire par ratio aussi. Ah oui oui, je l'ai le ratio. Attends.
+1:10:04
+L'institut des systèmes complexes héberge des mathématiciens, des informaticiens, des spécialistes des
+1:10:09
+données. Ils ont un super bon ratio. Ils mettent au point des outils pour analyser des phénomènes aussi
+1:10:14
+inextricables que la conversation permanente sur les réseaux sociaux. Tweet de Trump. Alors celui-là,
+1:10:22
+David Chavalarias et son équipe ont filtré le réseau Twitter pendant 3 mois. Ils ont capturé 20 millions de messages
+1:10:29
+qui tous concernent le climat. Ces messages émanent du monde entier.
+1:10:35
+Qui parle à qui ? Et comment les climatosceptiques et
+1:10:40
+leurs adversaires se disputent-ils cet espace virtuel ? Les chercheurs [musique] ont mis au point un système
+1:10:46
+qui permet de visualiser cette controverse géante. Elle a un rayonnement assez dingue hein.
+1:10:51
+Un point c'est une personne. Un trait entre deux personnes, c'est que l'une a relayé le message de l'autre.
+1:10:58
+Plus on relait les messages les uns des autres, plus les points se rapprochent. Deux points, c'est des gens qui sont à la frontière entre deux communautés.
+1:11:04
+Et voilà sous leurs yeux, la matérialisation du débat scientifique le plus vaste au monde.
+1:11:10
+Ici, on a l'ensemble des comptes Twitter qui forment la communauté des climatosceptiques et qui forment une
+1:11:16
+chambre d'éco très très dense avec des comptes qui vont se relayer entre eux et une information qui va circuler en boucle un petit peu comme dans un bocal.
+1:11:22
+Et on voit bien que cette communauté climatoceptique est très distincte de l'autre communauté qui est constituée
+1:11:28
+des comptes qui font consensus sur le climat. Là, on a quand même 140000 comptes, hein. On a beaucoup beaucoup de
+1:11:33
+gens là. Quand on observe toutes ces interactions qui se font sur les réseaux sociaux, on voit vraiment qu'il y a une
+1:11:39
+vie organique. Il y a des communautés qui se forment, elles naissent, elles vont recruter, elles vont grossir,
+1:11:45
+éventuellement elles vont mourir. Et donc pour que une communauté survive, qu'elle entretienne un certain type de
+1:11:51
+croyance, il faut qu'en permanence qu'elle compense les départs entre guillemets et donc elle recrute de
+1:11:56
+nouvelles personnes. Une personne se met à relayer les messages de la communauté des convaincus. Aussitôt cette proximité de
+1:12:03
+pensée se traduit sur l'écran. Une autre personne relait quant à elle des messages climatosceptiques.
+1:12:10
+Une nouvelle recrue pour la communauté. Tiens, voilà. Là, il y a là il y a vient d'avoir un recrutement
+1:12:17
+donc de personnes. Il y a Charlier qui vient d'arriver. Donc il est venu avec toute sa communauté. Une fois ce débat rendu visible et
+1:12:23
+observable inviv regarde que peut-on en conclure ? Ah ouais, c'est intéressant ça. Côté
+1:12:29
+sceptique, le cœur reste toujours là. C'estàd qu' en fait ils sont tout le temps en train de tweeter les gens là. Ils sont à la fois moins nombreux et
+1:12:34
+plus actifs et ce qui fait queils essayent de contrebalancer comme ça le débat. Exactement, ils sont suractifs. Il y a
+1:12:40
+des comptes qui ont des je sais pas 100000 tweets ou 200000 tweets en 10 ans. C'est ce qui est assez incroyable.
+1:12:46
+Donc là il colonise Twitter de cette manière là. C'est dingue. Il y a un noyau dur qui diffuse des arguments
+1:12:52
+en quantité astronomique. Voici donc l'atout des climatosceptiques dans cette guerre de territoire. un petit peu
+1:12:59
+de quoi faire vivre la communauté en dépit des faits qui s'accumulent
+1:13:11
+pour la communauté scientifique quasi unanime, le réchauffement climatique est sans équivoque et l'influence de l'homme
+1:13:17
+est claire. Mais pour autant, ce consensus ne s'impose pas sur les réseaux.
+1:13:24
+On voit bien que régulièrement, il y a des faits scientifiques qui viennent démentir les tests climatoceptiques et
+1:13:30
+c'est potentiellement dangereux pour cette communauté puisque ça peut leur faire perdre des membres et donc il y a une réaction quasi immunitaire sur de tr
+1:13:38
+jours. D'un coup, on va inonder les réseaux sociaux de faits alternatifs et on va être visible parce que l'on est
+1:13:43
+dans un environnement globalisé. Donc sans les réseaux sociaux, des communautés de cette taille-là ne
+1:13:48
+pourraient pas survivre à des faits qui démentent de manière aussi singlante leur croyances. [musique]
+1:13:59
+[musique] Qui propage ainsi la pensée
+Les Think Tanks climatosceptiques
+1:14:05
+climatoceptique et pour quelle raison ? Remont le fil des messages.
+1:14:11
+Prenons par exemple ce compte Twitter nommé Ortlands Institute. [musique] Qu'y a-t-il derrière ce point ?
+1:14:25
+Le Hortland Institute, c'est cette maison basse en bordure d'une rue calme.
+1:14:31
+C'est bureau où ne règne aucune agitation. Nous sommes pourtant dans l'un des think
+1:14:36
+tanks les plus réputés au monde. Ici, on produit des tweets [musique] mais aussi des articles, des
+1:14:41
+conférences, des livres. Le Hortland Institute a son expert
+1:14:46
+[musique] des questions climatiques et son directeur de la communication.
+1:14:52
+Aucun d'eux n'est scientifique, ce qui n'empêche pas cette organisation de diffuser puissamment une science
+1:14:58
+contraire sur le climat. Les faits scientifiques les plus
+1:15:03
+convaincants montrent qu'il n'y a pas de crise climatique. Il est clair que nous ne sommes pas face à cela.
+1:15:09
+Au Hartland Institute, nous sommes réputés pour notre travail avec les scientifiques qui ne croient pas que
+1:15:14
+l'homme soit en train de provoquer une crise climatique. Sans doute qu'on nous déteste un peu
+1:15:20
+partout. parce qu'on est connu pour ça. D'ailleurs, quand la communauté
+1:15:27
+climatoceptique se réunit, le Hortland Institute est toujours en haut de l'affiche. Sponsor ou cosponsor de
+1:15:34
+colloque comme celui-ci à Munich.
+1:15:40
+Mr. James Taylor Senior Felt.
+1:15:49
+Invité par une organisation allemande, James Taylor vient défendre son idée de la bonne démarche scientifique.
+1:16:08
+puisqu'il est dans la nature de la science de douter, dit-il en substance, la vérité est du côté des sceptiques.
+1:16:20
+Qui sont ces chercheurs qui persistent contre le consensus ? Sont-ils sceptiques parce qu'ils sont plus
+1:16:26
+scrupuleux que les autres, plus rigoureux ?
+1:16:41
+Sont-ils payés par l'industrie du pétrole pour nier les effets du CO2 sur le climat ?
+1:16:50
+Il est d'usage de chercher des liens d'intérêt entre les climatosceptiques et l'industrie.
+1:16:56
+Mais selon Naomi Oresquè, la meilleure explication est ailleurs.
+1:17:01
+En historienne, elle a étudié le parcours des premiers scientifiques à douter du réchauffement climatique, des
+1:17:07
+physiciens éminents. En lisant leurs articles, leurs notes et les courriers qu'ils s'envoyaient, nous
+1:17:13
+avons découvert que leur motivation n'était pas l'argent, elle était idéologique.
+1:17:24
+Ces hommes ont eu des rôles éminents durant la guerre froide. Ils croyaient profondément et sincèrement à la menace
+1:17:30
+communiste. Entre l'URSS et les États-Unis, à cette
+1:17:36
+époque, le terrain de la confrontation, c'est l'espace.
+1:17:50
+Les physiciens américains sont mobilisés pour bâtir un programme militaire et spatial, la science au service d'une
+1:17:57
+idée. Il pensaiit que leurs travaux scientifiques avaient aidé à contenir la menace communiste et à protéger la
+1:18:03
+démocratie américaine.
+1:18:15
+C'est presque devenu une obsession. L'URSS est mauvaise, l'Amérique est grande. Le communisme c'est mal, le
+1:18:22
+capitalisme c'est bien. Puis le monde communiste s'effondre.
+1:18:28
+Victoire pour l'Amérique et pour les physiciens engagés dans la croisade pour sa suprématie.
+1:18:35
+Pourtant, il ne désarme pas. Une conférence se tient à Washington. Parmi les orateurs, Fred Singer, un pionnier
+1:18:42
+de la conquête spatiale. Toutefois, il ne vient pas parler de fusée mais de climat.
+1:19:01
+La guerre froide étant finie, on dirait qu'ils ont eu besoin d'un nouvel ennemi et ils s'en sont pris aux écologistes
+1:19:07
+qu'ils voyaient comme des communistes masqués.
+1:19:17
+La plupart des solutions aux problèmes environnementaux passent par la réglementation. Pour eux, c'est une pente glissante vers le socialisme. Ils
+1:19:24
+appellent les écologistes des pastèques. Vert à l'extérieur, rouge à l'intérieur.
+1:19:31
+Ils se servent du mouvement écolo pour faire avancer le communisme et le socialisme à l'échelle mondiale. La
+1:19:37
+prétendue crise climatique, c'est leur prétexte pour faire ce qu'ils ont toujours voulu faire.
+1:19:43
+Il s'agit de remodeler la société à l'image du socialisme. Et le Institute se dresse devant eux et dit non.
+1:19:52
+Dans le sillage de ces scientifiques qui avaient embrassé une idéologie, le Hortland Institute est bien l'héritier
+1:19:58
+d'une époque. Je suis un gosse de la guerre froide de la liberté, c'est précieux.
+1:20:04
+Notre institut fondé pour promouvoir la liberté individuelle, le libre marché et moins d'État pour que les gens
+1:20:11
+poursuivent leurs objectifs librement et qu'ils vivent plus libre.
+1:20:18
+Mais maintenant, le changement climatique menace l'existence même de la vie sur terre et ça exige d'intervenir
+1:20:23
+de façon très forte et ça, ils ne l'accepte pas.
+1:20:29
+Pourquoi ? Parce que si le libre marché vous tient très à cœur, alors le changement climatique vous menace
+1:20:34
+émotionnellement parce que pour y remédier, il va falloir changer votre manière de faire des affaires.
+1:20:43
+Et pour certains, c'est très dur à admettre. Ça veut dire abandonner les voyages en
+1:20:49
+avion et les voitures à essence.
+1:20:57
+Notre mode de vie est menacé. Il n'y a pas de raison scientifique à cela.
+1:21:03
+Notre mode de vie, notre frénésie de consommation, nos façons de produire.
+1:21:08
+Voici ce qu'il faut changer si la science conclut à la responsabilité des hommes dans le réchauffement climatique.
+1:21:15
+Impensable pour certains.
+Biais cognitifs et théories du complot
+1:21:22
+La science, oui, mais pas celle qui menacerait nos convictions ou nos valeurs.
+1:21:27
+Pas si elle nous empêche de vivre heureux et insouciant.
+1:21:32
+Et si parfois nous avions en nous aussi le besoin de ne pas savoir ?
+1:21:40
+La psychologie a bien identifié les mécanismes cognitifs individuels par lesquels, à notre insu, nous
+1:21:46
+construisons nos croyances et nous limitons nous-mêmes nos connaissances. Ces mécanismes qui peuvent faire de
+1:21:53
+notre cerveau petite fabrique d'ignorance.
+1:21:59
+[musique] Notre cerveau est fait qui nous fait voir des choses qui ne sont pas réelles
+1:22:05
+mais qui vont dans le sens de nous satisfaire. C'est ce qu'on appelle les biais
+1:22:10
+[musique] cognitifs. Par exemple, il y a le biais de statuto.
+1:22:17
+La plupart d'entre nous préfèrent que les choses restent comme elles sont. Et puis on ne voit pas la nécessité de
+1:22:23
+changer quoi que ce soit car on a aussi un biais d'optimisme. Personne ne pense mourir d'une crise cardiaque demain. On
+1:22:29
+est tous optimistes et il y a d'autres B.
+1:22:39
+Mais le biais que je trouve particulièrement puissant chez les gens, c'est leur idéologie,
+1:22:45
+leurs opinions politiques et leur avis sur la façon dont la société devrait être organisée. C'est la variable
+1:22:51
+majeure pour expliquer leur attitude envers la science.
+1:22:57
+Chacun de nous a donc une histoire personnelle, des émotions, une vision du monde qui oriente notre perception des
+1:23:03
+faits soit. Mais comment ces biais peuvent-ils parfois nous faire carrément tourner le
+1:23:10
+dos à l'évidence scientifique ?
+1:23:18
+Professeur de psychologie à l'université de Bristol, Stéphane Lewandowski explore les rapports complexes que nous
+1:23:25
+entretenons avec la science. Il s'est demandé comment nous nous y prenons pour faire face à un consensus
+1:23:31
+scientifique qui nous incommode. Si vous êtes menacé par la science sur
+1:23:37
+un sujet, mais que vous voyez tous les scientifiques ou presque s'accorder sur ce sujet, vous êtes dans une situation
+1:23:44
+de conflit, il y a dissonance cognitive. Que vais-je faire de mes croyances si tous les scientifiques sont d'accord
+1:23:51
+pour dire que ce que je crois est menacé ?
+1:23:58
+Le professeur a imaginé une expérience. Il accueille les sujets qui se prêteront au jeu.
+1:24:18
+Chez chacun d'eux, il veut d'abord mesurer l'attitude face à des questions scientifiques, l'orientation politique
+1:24:24
+et le goût pour les théories du complot. Pour cela, il place les sujets face à des dizaines d'affirmations.
+1:24:31
+À eux de dire s'ils sont d'accord ou pas. Les faits n'existe plus. Le bon sens est
+1:24:37
+une méthode fiable et efficace pour établir la vérité. Le socialisme a de nombreux avantages sur le capitalisme.
+1:24:43
+Des organisations secrètes peuvent manipuler les gens psychologiquement. Sur 100 climatologue, combien selon vous
+1:24:49
+pensent que les émissions de CO2 sont à l'origine du changement climatique ?
+1:24:57
+Les résultats font apparaître une corrélation entre leur conviction politique, leur appétit plus ou moins
+1:25:03
+prononcé pour les théories du complot et ce qu'ils pensent des questions scientifiques.
+1:25:09
+Lorsqu'on leur demande d'expliquer pourquoi il existe un consensus scientifique, il recour à des théories
+1:25:14
+du complot. à chaque fois que ce consensus est en conflit avec leur vision du monde.
+1:25:23
+Pour faire fit du consensus scientifique, il est extrêmement pratique de se dire "Les scientifiques
+1:25:29
+se conformment à une pensée unique ou bien ils poursuivent un but politique ou ils font tous plus ou moins partie d'une
+1:25:34
+conspiration." Quand je me dis ça, je peux me raccrocher à mes convictions et rejeter
+1:25:40
+le consensus scientifique.
+1:25:57
+Une vérité scientifique menace votre vision du monde. adopter une théorie pour dire que les chercheurs sont tous
+1:26:03
+de connivance contre la vérité.
+1:26:19
+Sur de nombreux sujets, le complotisme règne et chacun clame sa théorie.
+1:26:29
+[musique] Les gens doutent des vaccins, ils sont pas fous les gens. C'est de la foutise. Vous comprenez ça
+1:26:36
+les amis ?
+1:26:42
+[musique]
+1:26:49
+Le vaccin et les nanoparticules sont donc injecté simultanément dans votre corps.
+1:26:54
+Cette pandémie est quelque chose qui a été organisé, le
+1:26:59
+crime parfait contre l'humanité. Les rumeurs et les contrerumeurs se
+1:27:06
+répandent. Les uns dénoncent des complots scientifiques, les autres dénoncent ceux qui dénoncent.
+1:27:20
+Sur les réseaux, c'est camp contre camp.
+1:27:28
+Ces affrontements ont-ils supplanté la lente et minutieuse démarche scientifique ?
+1:27:34
+Est-ce au final à chacun sa vérité ? Vous savez, si je laisse tomber ce crayon,
+1:27:41
+on observe la gravité. L'opinion n'a rien à voir là-dedans. Quelles que soient nos croyances, la
+1:27:47
+réalité finit par s'imposer. Les victimes des changements climatiques
+1:27:52
+ou les victimes de la pollution aux particules fines ou celles des maladies infectieuses là où on a cessé de
+1:27:58
+vacciner. Ces visages rappellent qu'on n'élude pas la vérité scientifique sans conséquence.
+1:28:08
+[acclamation] Cette vérité qui a aussi rattrapé Morton Downy, l'animateur de télé provoquant,
+1:28:13
+fumeur et fier de l'être.
+1:28:19
+Le voici quelques années plus tard témoignant devant le Congrès américain.
+1:28:42
+Il a eu un cancer du poumon. Alors, il a fait volte face et il a tout balancé.
+1:28:58
+Morton Downy est mort un an plus tard. Même lui avait fini par accepter les faits.
+1:29:05
+En dépit de tout, nos connaissances progressent. Elles se construisent tant bien que mal à travers les époques.
+La science et l'argent
+1:29:23
+[musique] Il y a quelques siècles, il fallait être fou pour affirmer contre tous que non, le soleil et les étoiles
+1:29:29
+ne tournent pas autour de nous, mais que c'est la terre qui tourne sur elle-même comme une toupie.
+1:29:35
+Ceux qui ont tenté les premiers de le prouver l'ont payé cher. Les travaux de Copernic ont été proscrits. Galilée a
+1:29:42
+été condamné. Avec eux, la recherche avait heurté de plein fouet un présupposé majeur de leur
+1:29:49
+époque. Il faut jamais oublier que la science est toujours encastrée dans la société
+1:29:56
+et que donc le contexte social global lui donne toujours une forme de contrainte.
+1:30:03
+Il y a 300 ans, les progrès scientifiquesent à l'église.
+1:30:08
+Mais aujourd'hui, c'est le marché qui prend le rôle de l'église. C'est l'économie qui est devenue l'autorité
+1:30:14
+difficile à contester. Autre temps, autre cadre. Ce qui fait
+1:30:21
+tourner le monde aujourd'hui, c'est l'économie. Quand la loi du marché remplace celle de
+1:30:27
+l'église, [musique] quelle nouvelle contrainte s'exerce sur la science ? Ce nouveau face-face biaisse-t-il la
+1:30:34
+recherche ? Il y a bien sûr le cas du chercheur pris
+1:30:40
+dans un conflit d'intérêt, le scientifique qui cesserait d'être objectif parce qu'il reçoit des financements qui l'influencent.
+1:30:48
+Mais l'emprise de l'économie sur la science dépasse de loin les cas individuels.
+1:30:54
+Ce que les lois du marché produisent sur la recherche ne se voit qu'avec un certain recul.
+1:31:01
+Le cadre actuel dans lequel la science se fait influence énormément le type de
+1:31:08
+science qu'on fait. L'économie de marché encadre la science. Elle valorise et
+1:31:14
+privilégie la science qu'on peut monétiser qui est lucrative.
+1:31:19
+Les chercheurs doivent générer de l'argent et en trouver. Et voici la science transformée en un marché où
+1:31:26
+chacun doit attirer l'attention.
+1:31:39
+Tous les labos au fond en compétition. Ils doivent faire valoir leur
+1:31:44
+spécificité et trouver les mots clés qui sont un peu à la mode. Au tournant des
+1:31:50
+années 2000, le mot clé c'était la génomique. Si vous disiez que vous travaillez de la génomique et que ça
+1:31:55
+vair des conséquences médicales, vous avez des millions de dollars. Donc en 2000, le chercheur devait dire
+1:32:02
+le mot génomique. En 2010, [musique] il devait dire nanotechnologie.
+1:32:08
+En 2020, il doit dire intelligence artificielle.
+1:32:19
+Pour la jeune génération de scientifiques, ce qui compte de plus en plus de nos jours, c'est est-ce que je peux déposer un brevet ? Sinon, ça ne
+1:32:25
+m'intéresse pas. [musique]
+1:32:36
+La compétition actuelle oriente la science dans une certaine direction. Et
+1:32:41
+donc pendant ce temps-là, il y a tout un ensemble de domaines inconnus qui restent en jacher.
+1:32:49
+Moins à la mode ou moins rentable à court terme, des territoires scientifiques sont désertés.
+1:33:00
+Certains chercheurs ont défini ce qu'ils appellent la science non faite.
+1:33:06
+Il s'agit de domaines scientifiques non étudiés car il n'y a aucun impératif commercial à le faire.
+1:33:15
+Laon [musique] science ou la science qui ne se fait pas. C'est l'expérience qui n'a [musique] pas
+1:33:21
+lieu, le laboratoire qu'on a même pas ouvert.
+1:33:27
+C'est une étude épidémiologique qui n'existe pas parce que jamais financé.
+1:33:32
+Ce sont les ouvrages scientifiques qui n'ont jamais été écrits, la thèse médicale jamais publiée.
+1:33:38
+Ce sont les vastes territoire de l'ignorance qu'on n'explore pas parce que ça ne rapporte rien ou parfois parce
+1:33:44
+qu'on préfère ne pas savoir.
+1:33:50
+Il y a différentes formes de recherche non faite. Il y a des domaines qui sont délaissés sans qu'on en ait conscience.
+1:33:57
+jusqu'à ce que l'opinion publique demande "Est-ce que vous pouvez nous éclairer sur tel domaine ?"
+1:34:03
+Et là, on se dit tiens, c'est vrai, on n'y avait même pas pensé.
+Conclusion
+1:34:11
+[musique]
+1:34:17
+Notre besoin de savoir est sans limite et notre émerveillement face à la science permanent.
+1:34:25
+Mais nous voyons aussi la science menacée. [musique] Qu'un virus se répande et le dénis
+1:34:30
+scientifique se répand avec lui. [musique]
+1:34:39
+Les controverses se multiplient et troublent notre entendement.
+1:34:45
+Montré l'efficacité du masque.
+1:34:50
+Des remèdes miracles apparaissent.
+1:35:00
+Des convictions biaisé gagne les esprits. Nous voyons à l'œuvre cette fabrique de
+1:35:06
+l'ignorance que les pionniers de la gneologie démontent méthodiquement pour nous.
+1:35:15
+Ils sont écoutés dans les universités les plus prestigieuses et désormais dans les forums, les tables
+1:35:21
+rondes, dans les médias pour que les scientifiques puissent faire de lache et de plus en plus dans les commissions
+1:35:28
+d'enquête et les parlements. [musique]
+1:35:33
+Ils sont encore peu nombreux, mais pour nous, le public, les citoyens,
+1:35:40
+ils sont une nouvelle force sur laquelle compter. Ils élaborent les outils, les méthodes.
+1:35:46
+Ils éclairent les manières de protéger un bien commun. La science et sa méticuleuse
+1:35:52
+progression.
